@@ -62,6 +62,15 @@ def crowd_block(prompt):
 # Added 2026-11-08 at the creator's request: goes at the very end of EVERY image generation prompt.
 FINAL_PASS = "Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints."
 
+# Added 2026-12-27, from art/PAGE-CONSTITUTION.md Part 2. Goes into every page prompt.
+PAGE_RULES = ("NO REPEATED CHARACTERS. Each named character appears only once inside a panel. Nobody in the background looks like a main character, and no two background people share a back view, haircut, bag or stance. Keep crowds small, about 4 to 8 people, anyone further away is a plain shape. "
+              "HANDS. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Use simple hands, such as a closed fist on a strap or hands in pockets, or keep hands out of frame, unless the panel needs an open hand. "
+              "POSITION AND BUBBLE ORDER. Whoever speaks first in a panel stands on the left or has the higher bubble, so reading left to right, top to bottom gives the lines in the order they are written. Every tail points at its own speaker. "
+              "SPACING. Give each character clear room. No head, hand or face is cut off by accident, no bodies merge, and no bubble or caption covers a face, a hand or an important object. Even gutters and an even white margin around the page. "
+              "CONTINUITY. Each character keeps the same facing direction, clothes, bag, bag size and light from panel to panel. People walk toward the place they are going to, and that place is never behind them. "
+              "UNIFORMS IN THE CROWD. Every boy wears the same gray toned short sleeved shirt and khaki pants, never a white shirt. Every girl wears a white blouse and white skirt. "
+              "SOUND EFFECT COUNT. Write each sound effect word exactly as many times as the panel description lists it, with no extra copies. ")
+
 # ---- Character lock and exact caption copy (added 2026-11-08 after the page 2 generation problems) ----
 # Goes at the very START of every prompt, before the page description. Only decided facts from story-bible/characters/.
 # No numeric heights here on purpose, so the generator never letters them on the page.
@@ -175,6 +184,7 @@ def build(name, prompt, chars, out, extra=()):
     if 'CHARACTER LOCK' not in prompt and lock_block(chars): prompt = lock_block(chars) + '\n\n' + prompt
     if 'REFERENCE IMAGE:' not in prompt and items: prompt = ref_note(items) + '\n\n' + prompt
     if 'CAPTIONS MUST READ EXACTLY' not in prompt and caption_block(prompt): prompt = prompt.rstrip() + '\n\n' + caption_block(prompt)
+    if 'page-' in name and 'NO REPEAT' not in prompt: prompt = prompt.rstrip() + '\n\n' + PAGE_RULES.strip()
     if 'ONE elbow' not in prompt: prompt = prompt.rstrip() + JOINTS
     if FINAL_PASS not in prompt: prompt = prompt.rstrip() + '\n\n' + FINAL_PASS
     lines = ['HIRAYA PROMPT BUNDLE: ' + name, '', 'HOW TO USE', '1. Attach the ONE image in this bundle (references.jpg) to your image generator. It combines these labeled panels: ' + ', '.join('%s (%s)' % (l, k.lower()) for l, k, _ in items) + '.']

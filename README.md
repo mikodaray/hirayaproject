@@ -32,6 +32,9 @@ Open `index.html` through GitHub Pages to read the cover and the chapter 1 pages
 - wiki.html: the story wiki. Entry 1 is the full Mythos writeup and entry 2 is a searchable glossary of every god, name, demigod, creature and monster. The glossary reads from wiki-data.js, which is built from story-bible/mythology/08 and 09. After you change those files, run `python3 tools/build-wiki-data.py` from the repo root.
 - Both are linked from the header of index.html.
 
+## Making a page
+Read `art/PAGE-CONSTITUTION.md` first. It has the full process, the rules every page prompt must have, and the check list for the result.
+
 ## Prompt bundles
 When a prompt is requested, it is sent as a zip: prompt.txt plus the character sheets needed. Make one with `python3 tools/make-prompt-bundle.py --page 2 --out <folder>` (or `--cover`, or `--name X --prompt-file F --chars jeff,hal`). The script lists which sheet is current for each character. When a new sheet replaces an old one, update SHEETS in that script.
 

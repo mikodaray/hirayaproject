@@ -130,3 +130,5 @@ Known mismatches against the character sheets, not fixed: Tandang Procopio's tat
 art/pages/ch1-page-01-v6-bw.png, approved by the creator 2026-11-23, 1024x1536, full size. Prompt: art/prompts/08-chapter-1-page-01-v6.md. Replaces ch1-page-01-v5-filipino-sfx.png, which is kept.
 
 art/pages/ch1-page-02-v3-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536, full size. Status: waiting for the creator to approve. Prompt: art/prompts/09-chapter-1-page-02-v3.md. Known issue: in panel 5 the bubble "You're a legend." sits left of "I got your favorite.", so read left to right the answer comes first. Older versions are kept.
+
+art/pages/ch1-page-02-v4-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536, full size, replaces v3. Checked with art/PAGE-CONSTITUTION.md. Retouched: one extra TAP removed, one crowd girl given lighter hair. Status: waiting for the creator to approve. Prompt: art/prompts/10-chapter-1-page-02-v4.md.

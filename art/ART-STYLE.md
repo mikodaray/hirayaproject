@@ -1,5 +1,7 @@
 # Art Style
 
+For how a page is made and checked, read PAGE-CONSTITUTION.md in this folder first.
+
 DECIDED by creator: the art style for Hiraya should be close to how the Naruto manga looks.
 
 ## What that means for us
