@@ -3,6 +3,9 @@
 ## DECIDED by the creator (2026-11-10)
 The children of the first gods become mythical creatures and beings. Some of them have become demigods and have powers.
 
+## The first creatures (DECIDED by the creator, 2026-12-27)
+The soldiers who survived the war became the first mythical creatures. Some are still loyal to their maker, and some are still angry that the war ended.
+
 ## How it works (DECIDED reading, confirmed by the creator 2026-11-10)
 The source names only two children of Maguayan and Captan (Lidagat and Lihangin), and four grandchildren (Licalibutan, Liadlao, Libulan, Lisuga). My reading is:
 - The named children carry the ten Agimats (see 02-the-ten-agimats.md), along with the gods and the first people.
