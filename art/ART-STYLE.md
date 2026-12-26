@@ -77,3 +77,7 @@ DECIDED by creator (2026-11-06): all the students are in high school (Durian Cit
 
 ## Reference
 - Group scene composition reference: low angle, one character close to the camera, others arranged behind on a diagonal (see art/prompts/01-cast-group-scene.md)
+
+## God designs (DECIDED by the creator, 2026-12-27)
+Rule: every god has an ancient Filipino (pre-colonial) design. Manga style, in color, a giant monstrous humanoid. Original designs only.
+Use for clothing and ornaments: bahag, tapis and woven wraps, putong head cloth, gold earrings, collars and armbands, batok tattoos. No armor or clothing from other cultures.
