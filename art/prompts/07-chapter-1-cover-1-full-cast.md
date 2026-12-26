@@ -46,7 +46,7 @@ TOP: THE AGTA fills the upper third, rising behind everyone, its two long arms s
 BEHIND THE GROUP, framed between its arms: a tear in the air. Left of it, a Durian City street at dusk with a jeepney, power lines and a concrete school wall. Right of it, the spirit world: a balete tree as big as a mountain with hanging roots, rivers of fireflies, and a sky holding two low suns and stars at once.
 
 MIDDLE BAND, waist up, smaller than the front row:
-JESTONI, on the right, turned three quarters away, looking back over his shoulder at the viewer with a hollow stare. Left arm straight down, right hand in his pocket so the tattooed arm shows. His shadow behind him is wrong: long, thin, wearing the Agta's grin, joining the Agta's smoke above.
+JESTONI, on the right, turned three quarters away, looking back at the viewer with a hollow stare. Left arm straight down, right hand in his pocket so the tattooed arm shows. His shadow behind him is wrong: long, thin, wearing the Agta's grin, joining the Agta's smoke above.
 DAN, far right behind Jestoni, arms folded, one shoulder forward, scowling down at the viewer.
 SIR ARCHIE, on the left, calm and knowing, his right hand holding a black coffee thermos at chest height, his left hand in his cardigan pocket, looking up at the Agta.
 TOTET, beside him, both hands holding a notebook to her chest, chin up, eyes bright and curious.
