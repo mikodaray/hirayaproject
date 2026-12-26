@@ -28,6 +28,8 @@ In the end they grew tired. Many of their soldiers had died, and all their child
 
 So they made peace. Each offered their only remaining child in marriage, and Lidagat and Lihangin were wed.
 
+The soldiers who survived the war became the first mythical creatures. Some are still loyal to their maker, and some are still angry that the war ended.
+
 ### Part 2, the children and the four
 Maguayan's daughter Lidagat (the sea) and Captan's son Lihangin (the wind) married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga. (source)
 DRAFT personalities, so each one can carry meaning later:
