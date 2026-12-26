@@ -16,6 +16,7 @@ DECIDED by the creator, 2026-12-27. This is how every Hiraya page is made. When 
 10. Save the image in art/pages/ under a new version name, add a line to art/README.md with the status and any known issue, then commit and push.
 11. UPLOAD EVERY NEW PAGE AT ONCE (creator, 2026-12-27). As soon as a page is downloaded, put it in art/pages/color/ and the reader with tools/publish.sh, then check it. If it fails the check, redo it and replace it. A page is approved only when the creator says so.
 12. Prompts for a whole chapter are built with tools/ch1run.py from tools/ch1run_specs/. Several Copilot chats can draw at the same time. Copilot has a MONTHLY IMAGE LIMIT, so check the first chat of each batch for the limit message.
+13. CANVA IS THE BACKUP (tested 2026-12-27). Import the reference sheet, generate at 2:3, place the picture in a 2:3 Canva design and export it as PNG 1024x1536, then save the real image file in the repo, never only a link. To fix a page, redraw it from a corrected prompt. Asking Canva to edit a finished page often breaks other panels.
 
 ## Part 2. Rules every page prompt must have
 1. NO REPEATED CHARACTERS. State how many times each named character appears in each panel. Nobody in the crowd looks like a main character. No two background people share a back view, haircut, bag or stance.

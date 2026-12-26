@@ -136,9 +136,10 @@ art/pages/ch1-page-02-v3-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536,
 art/pages/ch1-page-02-v4-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536, full size, replaces v3. Checked with art/PAGE-CONSTITUTION.md. Retouched: one extra TAP removed, one crowd girl given lighter hair. Status: waiting for the creator to approve. Prompt: art/prompts/10-chapter-1-page-02-v4.md.
 
 ## Chapter 1 in full color (2026-12-27)
-Files: art/pages/color/ch1-page-NN.png, all made in the Copilot app from art/prompts/ch1-run/. None is approved by the creator yet.
-- Done and in the reader: pages 1 to 44.
-- NOT DRAWN: pages 45 to 54. Copilot reached its monthly image limit. The prompts are ready in art/prompts/ch1-run/.
-- Retouched by hand: 10 (extra map lights removed), 13 (two extra hands removed), 27 (speech tail extended), 29 (stray mark in the lettering), 42 (one boy recolored).
+Files: art/pages/color/ch1-page-NN.png, saved as full size 1024x1536 images. Pages 1 to 44 were made in the Copilot app, pages 45 to 54 in Canva. None is approved by the creator yet.
+- Done and in the reader: all 54 pages.
+- Pages 45 to 54: Canva, from the page prompts in art/prompts/ch1-run/ (some were shortened or corrected for the final version) with the sheets in art/references/ch1-run/.
+- Known small issues: 48 the passers by still walk like Hal and Nikki, 50 the scream has fewer letters than the script, 53 the tikbalang looks like a plain horse, 54 the tattoo is on both arms of Jestoni and the stick throws light on the ground.
+- Retouched by hand: 10 (extra map lights removed), 13 (two extra hands removed), 27 (speech tail extended), 29 (stray mark in the lettering), 42 (one boy recolored), 45 (extra bubble tail removed), 48 (tattoo moved to the right arm, two passers by given black hair), 49 (brush removed from the broken stick, bracelet removed from Jeff), 52 (stray bubble tails removed), 54 (bubble edge repaired).
 - Pages 11 to 14 were drawn before the ancient Filipino god design rule. The gods need a redraw once their designs are final.
 - New color character sheets, version 2: Jestoni, Dan, the Agta, Papa, Mama, Gail and Janelle.
