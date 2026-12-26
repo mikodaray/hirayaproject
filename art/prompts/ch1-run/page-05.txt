@@ -1,6 +1,6 @@
 REFERENCE IMAGE: the attached image has labeled panels: JEFF, HAL BAUTISTA, MEL, NIKKI. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
 
-A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
 
 PAGE LAYOUT: six panels: a small panel on the left and a wide panel on the right in the top row, three small panels side by side in the middle row, and one medium panel across the bottom.
 
@@ -16,7 +16,7 @@ SETTING: the front walkway of the school, morning.
 
 PANEL 1, small, top left. Hal alone, bristling, one finger raised in protest, the other hand a fist at his side. He wears his glasses. Lettering: Hal says "I am NOT a pocket edition!"
 
-PANEL 2, wide, top right. NIKKI ON THE LEFT has just taken Hal's round glasses and holds them high above her head by one temple arm in her right hand. HAL ON THE RIGHT, without glasses, blinks and squints, both hands at his own cheeks. Two of her friends laugh far behind. Sound effect: "HABLOT".
+PANEL 2, wide, top right. NIKKI ON THE LEFT has just taken Hal's round glasses and holds them high above her head by one temple arm in her right hand. HAL ON THE RIGHT, without glasses, blinks and squints, both hands at his own cheeks. Far behind them two GIRLS, her friends in white blouses, laugh: one with a short dark bob, one with a brown ponytail. Sound effect: "HABLOT".
 
 PANEL 3, small, middle row left. What Hal sees without glasses: only soft blurred color shapes and smears, no clear faces. Lettering: one cloud shaped thought bubble with small trailing circles reads "I can't see anything".
 
