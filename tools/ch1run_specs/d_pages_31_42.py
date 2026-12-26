@@ -1,6 +1,7 @@
 JROOM = "Jestoni's small dark bedroom upstairs at night: band posters with no readable text, a desk, a cracked mirror, a bed, a window with a thin curtain, a big old tree outside."
 GREY = "The DREAM is drawn in cold gray and blue with almost no color, tilted lines and heavy black. "
 POSSESSED = "Jestoni wears his uniform with the spiked belt and bracelets, no scrape and no bruise anymore. His shadow is too long and too dark and has two faint red eyes. "
+LABEL['kid'] = 'LITTLE JESTONI'
 LOCK['kid'] = "LITTLE JESTONI: Jestoni as a seven year old boy in the dream, small, short straight black hair with a fringe over his right eye, plain light blue pajamas, no tattoos, no piercing, no bracelets."
 PAGES[31] = dict(chars=['jestoni','agta'], layout="five panels: a wide panel across the top, then three small panels side by side, then a large panel filling the bottom half.",
  setting=JROOM + " The light is just switched off, only moonlight.",

@@ -1,0 +1,35 @@
+REFERENCE IMAGE: the attached image has labeled panels: JESTONI CHING, THE AGTA. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: five panels: a wide panel across the top, then three small panels side by side, then a large panel filling the bottom half.
+
+CHARACTER LOCK. Only these named characters appear: JESTONI CHING, THE AGTA.
+JESTONI CHING: 18 year old male student, tall and slender with narrow shoulders. Long straight jet black emo hair to his jaw, a heavy fringe over his RIGHT eye, pale tired face, a small silver ring in his left nostril. Modern black punk tattoos over his whole RIGHT arm only, his left arm is bare. School shirt untucked, a black spiked belt, stacks of black bracelets on both wrists. Never wears glasses.
+THE AGTA: a tree spirit, not human. Very tall and thin, one solid matte black shape like a living shadow with smoky edges and a faint root pattern, long arms, long pointed fingers, hair like thin dark hanging roots. The face has only two round glowing RED eyes and a very wide crooked grin of small white pointed teeth. No clothes, no nose.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: Jestoni's small dark bedroom upstairs at night: band posters with no readable text, a desk, a cracked mirror, a bed, a window with a thin curtain, a big old tree outside. The light is just switched off, only moonlight.
+
+PANEL 1, wide, across the top. JESTONI ON THE LEFT stands beside the wall with one finger on the light switch, the room around him falling into black. Sound effect: "CLICK".
+
+PANEL 2, small, left. Moonlight through the window, the curtain waves. No people.
+
+PANEL 3, small, center. The tree outside, one bent branch shaking, empty. No creature. No lettering.
+
+PANEL 4, small, right. The Agta leaps from the tree toward the viewer, long arms spread wide, red eyes. Sound effect: "SWOOSH".
+
+PANEL 5, large, bottom half. ON THE LEFT the Agta pours through the closed window glass like black smoke, the glass is not broken, its long arms and red eyes stretch down into the long shadow on the floor. ON THE RIGHT Jestoni stands with his back to it, looking down, noticing nothing. The shadow on the floor ripples like water and has two red eyes. Sound effect: "ZUUUUM".
+
+PAGE NOTES: Scary page, use a lot of black. Jestoni wears no belt and no bracelets, a small scrape on his cheek. No dialogue and no caption boxes.
+
+FACES, animated and clear: Jestoni is tired and unaware. The Agta is thrilled.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

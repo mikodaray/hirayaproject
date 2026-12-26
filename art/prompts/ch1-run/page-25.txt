@@ -1,0 +1,35 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, PAPA. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: five panels: two small panels side by side across the top, then a large panel, then two small panels side by side at the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, PAPA.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+PAPA: Jeff's father, late forties, tall, lean and strong, sun browned skin, messy short black hair with gray at the temples, light stubble, tired kind eyes. Faded dark blue work polo, gray work pants, a grease stained white towel over his left shoulder, a small carved wooden sun charm on a brown cord. Never wears glasses.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the carport at night, the open engine of the jeepney, one work lamp giving warm light from below, dark street behind.
+
+PANEL 1, small, top left. PAPA ALONE, seen from the side, bent over the engine, a wrench in one hand, eyes on his work. Lettering: Papa says "Mama says your marks are high again."
+
+PANEL 2, small, top right. JEFF ALONE, seen from the other side, tightens a bolt with a wrench, one hand on the wrench, the other resting on the metal. Lettering: Jeff says "They're okay."
+
+PANEL 3, large. PAPA ON THE LEFT and JEFF ON THE RIGHT look at each other across the open engine. Papa holds a flashlight pointing down in one hand, one eyebrow up, lit from below. Lettering: high on the left Papa says "High marks. Every time. You're not cheating, are you?" Lower on the right Jeff says "Pa. I just study. A lot."
+
+PANEL 4, small, bottom left. Close up of Jeff's face only, no hands, eyes shining. Lettering: Jeff says "That way, when I'm done, I'm free."
+
+PANEL 5, small, bottom right. Close up of Papa's face and shoulder only, no hands, looking sideways. Lettering: Papa says "Free for what?"
+
+PAGE NOTES: Jeff is home from school, still in his blue school shirt and khaki pants, without his bag, wearing his stone pendant. Nobody on this page wears glasses. No caption boxes.
+
+FACES, animated and clear: Papa teases with a straight face, then a sly half smile. Jeff is modest, a little offended, then his eyes light up with a dream.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

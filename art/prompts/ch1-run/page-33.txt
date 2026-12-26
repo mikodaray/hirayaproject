@@ -1,0 +1,31 @@
+There is no reference image for this page. Draw everything from the text.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: four panels: a wide panel across the top, then two small panels side by side, then a large panel filling the bottom half.
+
+CHARACTER LOCK. Only these named characters appear: LITTLE JESTONI.
+LITTLE JESTONI: Jestoni as a seven year old boy in the dream, small, short straight black hair with a fringe over his right eye, plain light blue pajamas, no tattoos, no piercing, no bracelets.
+Same face, hair, build and clothes in every panel.
+
+SETTING: a nightmare version of a small kitchen: the ceiling far too high, the table far too long, many empty bottles.
+
+PANEL 1, wide, across the top. Little Jestoni, tiny, stands ON THE LEFT, seen from behind, beside the giant long table covered with empty bottles. Lettering: a caption box reads "In the dream, the house was bigger. Or he was smaller."
+
+PANEL 2, small, left. Little Jestoni looks at his own two small open palms, five fingers on each hand. No lettering.
+
+PANEL 3, small, right. The huge black shadow of a big man holding a bottle fills the wall. No real person, no face. Sound effect: "THUD THUD".
+
+PANEL 4, large, bottom half. Little Jestoni sits ON THE RIGHT in the corner, knees up, both arms over his head. The giant shadow covers the wall ON THE LEFT, far from him. The floor behind the boy has a black crack. Lettering: Little Jestoni says "Stop... please stop..."
+
+PAGE NOTES: The DREAM is drawn in cold gray and blue with almost no color, tilted lines and heavy black. Nobody touches the boy and no violence is shown. The father is only a shadow on a wall.
+
+FACES, animated and clear: Little Jestoni is lost, then confused, then very scared with tears in his eyes.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.
