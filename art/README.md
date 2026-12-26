@@ -134,3 +134,11 @@ art/pages/ch1-page-01-v6-bw.png, approved by the creator 2026-11-23, 1024x1536, 
 art/pages/ch1-page-02-v3-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536, full size. Status: waiting for the creator to approve. Prompt: art/prompts/09-chapter-1-page-02-v3.md. Known issue: in panel 5 the bubble "You're a legend." sits left of "I got your favorite.", so read left to right the answer comes first. Older versions are kept.
 
 art/pages/ch1-page-02-v4-bw-sfx.png, generated 2026-12-27 in Copilot, 1024x1536, full size, replaces v3. Checked with art/PAGE-CONSTITUTION.md. Retouched: one extra TAP removed, one crowd girl given lighter hair. Status: waiting for the creator to approve. Prompt: art/prompts/10-chapter-1-page-02-v4.md.
+
+## Chapter 1 in full color (2026-12-27)
+Files: art/pages/color/ch1-page-NN.png, all made in the Copilot app from art/prompts/ch1-run/. None is approved by the creator yet.
+- Done and in the reader: pages 1 to 44.
+- NOT DRAWN: pages 45 to 54. Copilot reached its monthly image limit. The prompts are ready in art/prompts/ch1-run/.
+- Retouched by hand: 10 (extra map lights removed), 13 (two extra hands removed), 27 (speech tail extended), 29 (stray mark in the lettering), 42 (one boy recolored).
+- Pages 11 to 14 were drawn before the ancient Filipino god design rule. The gods need a redraw once their designs are final.
+- New color character sheets, version 2: Jestoni, Dan, the Agta, Papa, Mama, Gail and Janelle.

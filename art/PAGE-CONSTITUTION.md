@@ -14,7 +14,8 @@ DECIDED by the creator, 2026-12-27. This is how every Hiraya page is made. When 
 9. If anything fails, write down each finding, fix the prompt so each finding is answered, save it as the next version, and generate again. Stop after 3 tries on one page, show the best one, and tell the creator what is still wrong.
    A very small mistake on a good page, such as one extra sound effect or two crowd people with the same hair, may be retouched directly on the image. Hands, faces, positions and bubbles are never patched, they are regenerated. Always tell the creator what was retouched.
 10. Save the image in art/pages/ under a new version name, add a line to art/README.md with the status and any known issue, then commit and push.
-11. Show the page to the creator with the check results. A page is approved only when the creator says so. Do not put it in the reader unless the creator asks.
+11. UPLOAD EVERY NEW PAGE AT ONCE (creator, 2026-12-27). As soon as a page is downloaded, put it in art/pages/color/ and the reader with tools/publish.sh, then check it. If it fails the check, redo it and replace it. A page is approved only when the creator says so.
+12. Prompts for a whole chapter are built with tools/ch1run.py from tools/ch1run_specs/. Several Copilot chats can draw at the same time. Copilot has a MONTHLY IMAGE LIMIT, so check the first chat of each batch for the limit message.
 
 ## Part 2. Rules every page prompt must have
 1. NO REPEATED CHARACTERS. State how many times each named character appears in each panel. Nobody in the crowd looks like a main character. No two background people share a back view, haircut, bag or stance.
@@ -24,11 +25,13 @@ DECIDED by the creator, 2026-12-27. This is how every Hiraya page is made. When 
 5. SPACING. Clear room around each character. No head, hand or face cut off by accident, no merged bodies, no bubble or caption over a face, a hand or an important object. Even gutters and an even white margin around the page.
 6. CONTINUITY. A character keeps the same facing, clothes, bag, bag size and light from panel to panel unless the story changes it.
 7. PLACE LOGIC. State the direction of travel and what is behind the characters. Nobody walks away from the place they are going to.
-8. UNIFORMS IN THE CROWD. Boys wear the same gray toned shirt and khaki pants, girls wear a white blouse and white skirt.
+8. UNIFORMS IN THE CROWD. Boys wear the same blue shirt and khaki pants, girls wear a white blouse and white skirt.
 9. SMALL CROWDS. Give a number, about 4 to 8 people. Anyone further away is a plain shape.
 10. PROPS. Say the material and shape of story objects, for example an opaque paper bag, not plastic.
 11. SOUND EFFECT COUNT. Say exactly how many times each sound effect word is written, and that no extra copy is allowed.
-12. Everything in ART-STYLE.md: character lock, no extra text, intro caption only once, varied poses, focus on the main character, expressions, one elbow per arm, Filipino sound effects, black and white, and the final anatomy line at the very end.
+12. Everything in ART-STYLE.md: character lock, no extra text, intro caption only once, varied poses, focus on the main character, expressions, one elbow per arm, Filipino sound effects, full color, and the final anatomy line at the very end.
+13. ARMS IN SIDE VIEWS. When one arm is raised, say where the other arm is. Extra third arms appeared on pages 13 and 31.
+14. THREE LINE EXCHANGES. When one character speaks first and last, put the last bubble low, next to that speaker. Pages 23 and 24 failed without this.
 
 ## Part 3. Check list, zoom in on every panel
 - [ ] Number of panels, layout and reading order match the storyboard
@@ -41,7 +44,7 @@ DECIDED by the creator, 2026-12-27. This is how every Hiraya page is made. When 
 - [ ] Hair, glasses, necklace, bags and uniforms match the character sheets in every panel
 - [ ] Direction of travel and background make sense, and props are correct
 - [ ] Faces show the right emotion
-- [ ] Black and white only, no Japanese sound effects, no watermark
+- [ ] Full color, no Japanese sound effects, no watermark
 - [ ] Even margins and gutters, nothing cut off by accident
 
 ## Why these rules exist

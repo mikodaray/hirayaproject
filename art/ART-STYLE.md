@@ -8,11 +8,11 @@ DECIDED by creator: the art style for Hiraya should be close to how the Naruto m
 - Bold, confident ink linework with varied line weight
 - Dynamic poses and dramatic camera angles, like low angle wide lens shots
 - Expressive faces, with exaggerated comedy reactions mixed with serious moments
-- Heavy hatching and screentone shading in black and white pages, rich flat color on covers
+- Heavy hatching and rich flat cel color on pages and covers
 - Strong foreground and background depth in group shots
 
-## Black and white rule
-DECIDED by creator: the chapter pages are black and white like a real manga, with black ink, white paper, and gray screentone. No color on interior pages. Covers can stay in color unless the creator says otherwise.
+## Color rule
+DECIDED by the creator, 2026-12-27: the chapter pages are in FULL COLOR, black ink lines with flat cel color, as normal per page Japanese manga. Not a scrolling webtoon. This replaces the old black and white rule.
 Colors that matter in the story (Jeff's ube hair, blue uniforms) are shown with screentone shades. Keep a color note in the character docs so a colorist knows the real colors.
 
 ## Reading direction
