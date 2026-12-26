@@ -9,7 +9,7 @@ Panels inside a page read left to right. Dialogue is spoken in Bisaya, shown in 
 ## Page 31 (5 panels): The merge
 Layout: wide panel, three small panels, a large panel at the bottom.
 
-**1. WIDE.** Jared's hand flips the switch. The room goes black. Jared stands in the dark, not moving yet.
+**1. WIDE.** Jestoni's hand flips the switch. The room goes black. Jestoni stands in the dark, not moving yet.
 SFX: "CLICK"
 
 **2. SMALL.** Moonlight through the window. The curtain waves.
@@ -19,7 +19,7 @@ SFX: "CLICK"
 **4. SMALL.** A dark shape launches from the branch, arms wide.
 SFX: "SWOOSH"
 
-**5. LARGE.** The Agta flies through the window like smoke, the glass stays whole, and dives into the long shadow on the floor behind Jared. The shadow ripples. For one second, the shadow has red eyes. Jared, still standing in the dark, notices nothing.
+**5. LARGE.** The Agta flies through the window like smoke, the glass stays whole, and dives into the long shadow on the floor behind Jestoni. The shadow ripples. For one second, the shadow has red eyes. Jestoni, still standing in the dark, notices nothing.
 SFX: "ZUUUUM"
 Art note: DRAFT. This is the scary beat of the chapter, so use a lot of black.
 
@@ -28,10 +28,10 @@ Art note: DRAFT. This is the scary beat of the chapter, so use a lot of black.
 ## Page 32 (5 panels): Sleep
 Layout: wide panel, two small panels, a wide panel, a large panel at the bottom.
 
-**1. WIDE.** Jared's shadow on the floor, in the moonlight. It is a little too long and a little too dark, and its shape does not quite match Jared's.
+**1. WIDE.** Jestoni's shadow on the floor, in the moonlight. It is a little too long and a little too dark, and its shape does not quite match Jestoni's.
 
-**2. SMALL.** Jared lies down on the bed, tired.
-JARED: "Why am I so tired all of a sudden..."
+**2. SMALL.** Jestoni lies down on the bed, tired.
+JESTONI: "Why am I so tired all of a sudden..."
 
 **3. SMALL.** He pulls the blanket up to his chin.
 
@@ -39,7 +39,7 @@ JARED: "Why am I so tired all of a sudden..."
 SFX: "ZZZ"
 
 **5. LARGE.** A pure black panel. Far in the center, one tiny faint light, a glimmer of dawn, grows slowly brighter.
-CAPTION: "And so Jared dreamed."
+CAPTION: "And so Jestoni dreamed."
 Art note: the light is the banaag, the first glimmer (the chapter title). The dream sequence starts here. DRAFT, the creator will add the details.
 
 ---
@@ -47,16 +47,16 @@ Art note: the light is the banaag, the first glimmer (the chapter title). The dr
 ## Page 33 (4 panels): The dream
 Layout: wide panel, two small panels, a large panel at the bottom.
 
-**1. WIDE.** Jared opens his eyes inside the dream. He stands in his own kitchen, but everything is gray and stretched, the ceiling too high, the table too long. Empty bottles cover the table.
+**1. WIDE.** Jestoni opens his eyes inside the dream. He stands in his own kitchen, but everything is gray and stretched, the ceiling too high, the table too long. Empty bottles cover the table.
 CAPTION: "In the dream, the house was bigger. Or he was smaller."
 
-**2. SMALL.** Jared looks at his hands. They are a child's hands. He is seven years old again, in pajamas.
+**2. SMALL.** Jestoni looks at his hands. They are a child's hands. He is seven years old again, in pajamas.
 
 **3. SMALL.** A huge man's shadow fills the wall above him. No face, only the shadow and a bottle in its hand.
 SFX: "THUD THUD"
 
-**4. LARGE.** Little Jared backs into a corner under the giant shadow, arms over his head. The floor behind him is cracking open into pure black.
-JARED: "Stop... please stop..."
+**4. LARGE.** Little Jestoni backs into a corner under the giant shadow, arms over his head. The floor behind him is cracking open into pure black.
+JESTONI: "Stop... please stop..."
 Art note: no violence is shown. The father is only a shadow. This is a memory turned into a nightmare.
 
 ---
@@ -64,16 +64,16 @@ Art note: no violence is shown. The father is only a shadow. This is a memory tu
 ## Page 34 (5 panels): The offer
 Layout: two small panels, a wide panel, two medium panels at the bottom.
 
-**1. SMALL.** A long thin hand reaches out of the black crack in the floor and rests on little Jared's shoulder.
+**1. SMALL.** A long thin hand reaches out of the black crack in the floor and rests on little Jestoni's shoulder.
 
-**2. SMALL.** Little Jared turns. Two glowing eyes and a crooked grin float in the dark behind him.
+**2. SMALL.** Little Jestoni turns. Two glowing eyes and a crooked grin float in the dark behind him.
 AGTA: "Poor little thing. Always the small one."
 
 **3. WIDE.** The Agta rises behind him, long and thin, its arms wrapping the corner like smoke. The giant shadow of the father freezes on the wall.
 AGTA: "You hate him. You hate the big boy at school. You hate yourself most of all. I can taste it."
 
-**4. MEDIUM.** Little Jared, trembling, but looking up at the Agta.
-JARED: "Who are you?"
+**4. MEDIUM.** Little Jestoni, trembling, but looking up at the Agta.
+JESTONI: "Who are you?"
 AGTA: "A friend who was asleep. You woke me with a stone."
 
 **5. MEDIUM.** The Agta holds out its long hand, palm up. A small black flame burns in it.
@@ -84,9 +84,9 @@ AGTA: "Give me the hate. I will make you tall."
 ## Page 35 (full page SPLASH): The deal
 Layout: one full page image.
 
-**1. LARGE.** Splash page. Jared, grown again and standing tall, takes the black flame. His shadow rises behind him as the huge grinning Agta, many times his size, its arms spread across the whole page. The father's shadow is small now, and it shrinks at the edge of the page.
-CAPTION: "And Jared, who had never been tall enough, said yes."
-JARED: "...Make them stop."
+**1. LARGE.** Splash page. Jestoni, grown again and standing tall, takes the black flame. His shadow rises behind him as the huge grinning Agta, many times his size, its arms spread across the whole page. The father's shadow is small now, and it shrinks at the edge of the page.
+CAPTION: "And Jestoni, who had never been tall enough, said yes."
+JESTONI: "...Make them stop."
 SFX: "FWOOOM"
 Art note: one page image, the grand event of the middle of the chapter. Heavy black, the eyes and the grin are the only white.
 
@@ -95,21 +95,21 @@ Art note: one page image, the grand event of the middle of the chapter. Heavy bl
 ## Page 36 (5 panels): Morning
 Layout: wide panel, two small panels, two medium panels at the bottom.
 
-**1. WIDE.** Morning light in Jared's room. He sits up in bed, wide awake. The room looks the same. The broken bracelet is on the desk.
+**1. WIDE.** Morning light in Jestoni's room. He sits up in bed, wide awake. The room looks the same. The broken bracelet is on the desk.
 SFX: "TIK TAK"
 
-**2. SMALL.** Jared touches his cheek. The scrape is gone.
-JARED (thinking): "It doesn't hurt. Nothing hurts."
+**2. SMALL.** Jestoni touches his cheek. The scrape is gone.
+JESTONI (thinking): "It doesn't hurt. Nothing hurts."
 
 **3. SMALL.** He puts on his spiked belt and bracelets. His shadow on the wall puts them on half a second late.
 
 **4. MEDIUM.** Downstairs. His mother at the sink with her back turned, a plate of fried egg and rice waiting on the table. The father is not in the room, only his snoring from the sofa off panel.
-MAMA: "Jared? You're up early. Eat first."
+MAMA: "Jestoni? You're up early. Eat first."
 SFX: "ZZZ"
 
-**5. MEDIUM.** Jared at the door, looking back at her. For one panel he is just a tired boy who loves his mother.
-JARED: "I'll be okay today, Ma."
-Art note: Jared's mother is seen only from behind or in part. Her design is open.
+**5. MEDIUM.** Jestoni at the door, looking back at her. For one panel he is just a tired boy who loves his mother.
+JESTONI: "I'll be okay today, Ma."
+Art note: Jestoni's mother is seen only from behind or in part. Her design is open.
 
 ---
 
@@ -151,7 +151,7 @@ JEFF (thinking): "It's warm."
 **4. SMALL.** Nikki and her friends pass them at the gate. Nikki flicks her hair and does not look at Jeff. Her friends wave at him behind her back.
 NIKKI: "Morning, weirdo."
 
-**5. MEDIUM.** By the gate, Jared walks in alone, hands in his pockets. Students make room without knowing why. His shadow is longer than it should be in the morning sun.
+**5. MEDIUM.** By the gate, Jestoni walks in alone, hands in his pockets. Students make room without knowing why. His shadow is longer than it should be in the morning sun.
 SFX: "TIBOK"
 
 ---
@@ -171,7 +171,7 @@ NIKKI: "Of course he knows."
 **4. MEDIUM.** Sir Archie, with his storyteller eyes.
 SIR ARCHIE: "The Agta. Tall, dark, fond of old trees. They say it sleeps for years. They say you should never throw things at its house."
 
-**5. SMALL.** At the back of the room, Jared, staring at his desk. His fist tightens.
+**5. SMALL.** At the back of the room, Jestoni, staring at his desk. His fist tightens.
 
 ---
 
@@ -187,6 +187,6 @@ SIR ARCHIE: "Stories differ. My lola said it eats what we refuse to let go of."
 **3. WIDE.** The class laughs nervously. The ceiling fan slows for a second, then spins again.
 SFX: "WUP... WUP... WUP"
 
-**4. LARGE.** Sir Archie looks straight at the back of the room, over his glasses. Jared looks up. For a moment the two lock eyes. Behind Jared, his shadow on the wall is turned the wrong way, facing the teacher.
+**4. LARGE.** Sir Archie looks straight at the back of the room, over his glasses. Jestoni looks up. For a moment the two lock eyes. Behind Jestoni, his shadow on the wall is turned the wrong way, facing the teacher.
 SIR ARCHIE (thinking): "...Hm."
 Art note: a hint that Sir Archie sees more than a teacher should.

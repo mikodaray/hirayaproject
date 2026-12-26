@@ -140,42 +140,42 @@ Art note: optional beat, TO CONFIRM. Papa pauses for a second and looks out towa
 
 ---
 
-## Page 27 (5 panels): Jared at home
+## Page 27 (5 panels): Jestoni at home
 Layout: wide panel, two small panels, two medium panels at the bottom.
 
-**1. WIDE.** Night. A small, narrow house with one dim upstairs window. Inside, Jared's room: band posters, a desk lamp, a notebook, a cracked mirror. The broken bracelet lies on the desk.
-CAPTION: "Jared's house."
+**1. WIDE.** Night. A small, narrow house with one dim upstairs window. Inside, Jestoni's room: band posters, a desk lamp, a notebook, a cracked mirror. The broken bracelet lies on the desk.
+CAPTION: "Jestoni's house."
 
-**2. SMALL.** Jared sits at the desk with headphones around his neck, opens the notebook, and tries to draw.
+**2. SMALL.** Jestoni sits at the desk with headphones around his neck, opens the notebook, and tries to draw.
 
 **3. SMALL.** From downstairs, the muffled sound of a TV and a man's slurred shouting. We only see the floor and a thin line of light under the door.
 DAD (muffled, from downstairs): "WHERE'S MY DINNER?!"
 SFX: "CRASH"
 
-**4. MEDIUM.** Jared puts the headphones on and presses them against his ears, eyes squeezed shut, the veins in his temples showing.
+**4. MEDIUM.** Jestoni puts the headphones on and presses them against his ears, eyes squeezed shut, the veins in his temples showing.
 SFX: "THROB THROB"
 
-**5. MEDIUM.** Through the headphones, a small, frightened voice from downstairs. Jared's fist closes on the pencil and it snaps.
+**5. MEDIUM.** Through the headphones, a small, frightened voice from downstairs. Jestoni's fist closes on the pencil and it snaps.
 MAMA (muffled, from downstairs): "Please... lower your voice..."
 SFX: "SNAP"
-Art note: nothing violent is shown here either. Sound, shadow and Jared's face only.
+Art note: nothing violent is shown here either. Sound, shadow and Jestoni's face only.
 
 ---
 
-## Page 28 (4 panels): What Jared tells himself
+## Page 28 (4 panels): What Jestoni tells himself
 Layout: large panel, two small panels, a wide panel at the bottom.
 
-**1. LARGE.** Jared sits on the edge of his bed, staring at the broken bracelet in his palm. His reflection in the cracked mirror is split in two.
-JARED (muttering): "I'm taller than him now. I could stop him."
+**1. LARGE.** Jestoni sits on the edge of his bed, staring at the broken bracelet in his palm. His reflection in the cracked mirror is split in two.
+JESTONI (muttering): "I'm taller than him now. I could stop him."
 
-**2. SMALL.** Jared, looking away.
-JARED: "But every time, I just... stand there."
+**2. SMALL.** Jestoni, looking away.
+JESTONI: "But every time, I just... stand there."
 
-**3. SMALL.** Jared, jaw tight.
-JARED: "I can't even stand up to Dan. How am I supposed to stand up to him?"
+**3. SMALL.** Jestoni, jaw tight.
+JESTONI: "I can't even stand up to Dan. How am I supposed to stand up to him?"
 
-**4. WIDE.** Jared clenches his fist on his knee. The lamp flickers. Behind him, the curtain stirs, though the window is closed.
-JARED: "I hate this. I hate him. I hate that I can't do anything."
+**4. WIDE.** Jestoni clenches his fist on his knee. The lamp flickers. Behind him, the curtain stirs, though the window is closed.
+JESTONI: "I hate this. I hate him. I hate that I can't do anything."
 SFX: "THROB"
 
 ---
@@ -183,14 +183,14 @@ SFX: "THROB"
 ## Page 29 (4 panels): The watcher
 Layout: wide panel, two small panels, a large panel at the bottom.
 
-**1. WIDE.** Jared's house from outside at night, one window lit. A huge old tree stands beside it, its branches reaching toward the roof.
+**1. WIDE.** Jestoni's house from outside at night, one window lit. A huge old tree stands beside it, its branches reaching toward the roof.
 
 **2. SMALL.** A branch bends. Two red eyes open in the leaves.
 
-**3. SMALL.** The Agta, crouched on the branch outside Jared's window, tilts its head and sniffs the air.
+**3. SMALL.** The Agta, crouched on the branch outside Jestoni's window, tilts its head and sniffs the air.
 SFX: "SNIFF"
 
-**4. LARGE.** Close up of the Agta's grin, with the lit window of Jared's room reflected in its red eyes. Through the glass, Jared is a tiny figure on the edge of his bed.
+**4. LARGE.** Close up of the Agta's grin, with the lit window of Jestoni's room reflected in its red eyes. Through the glass, Jestoni is a tiny figure on the edge of his bed.
 AGTA: "I can feel it from here. The anger. The shame. So much hate, for a boy who has so little."
 Then, softly: "Let me help you with that."
 
@@ -199,12 +199,12 @@ Then, softly: "Let me help you with that."
 ## Page 30 (4 panels): Lights out
 Layout: two small panels, a wide panel, a large panel at the bottom.
 
-**1. SMALL.** Jared rubs his eyes and closes the notebook.
-JARED: "Just sleep. Tomorrow's the same anyway."
+**1. SMALL.** Jestoni rubs his eyes and closes the notebook.
+JESTONI: "Just sleep. Tomorrow's the same anyway."
 
 **2. SMALL.** He takes off his spiked belt and bracelets and sets them on the desk one by one. Without them, he looks a lot younger.
 
-**3. WIDE.** Jared crosses the room and stops by the door, next to the light switch. Downstairs, the shouting has stopped. The house is quiet.
+**3. WIDE.** Jestoni crosses the room and stops by the door, next to the light switch. Downstairs, the shouting has stopped. The house is quiet.
 
-**4. LARGE.** Jared, standing by the switch with one hand raised. His shadow stretches long across the wall behind him. In the dark window, behind his reflection, two red eyes.
-JARED (quietly, toward the floor): "Good night, Ma."
+**4. LARGE.** Jestoni, standing by the switch with one hand raised. His shadow stretches long across the wall behind him. In the dark window, behind his reflection, two red eyes.
+JESTONI (quietly, toward the floor): "Good night, Ma."

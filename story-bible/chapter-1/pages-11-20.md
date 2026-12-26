@@ -90,7 +90,7 @@ Art note: the necklace under Jeff's collar is warm. Do not show it glowing yet, 
 
 ## Page 15 (5 panels): After school
 Layout: wide panel, two small panels, a medium panel, a large panel at the bottom.
-Why nobody is with Jared: he is a loner. Jeff goes home early because his mother needs him, Mel has violin lessons, and Hal has science club. DRAFT, TO CONFIRM.
+Why nobody is with Jestoni: he is a loner. Jeff goes home early because his mother needs him, Mel has violin lessons, and Hal has science club. DRAFT, TO CONFIRM.
 
 **1. WIDE.** The school gate in the golden afternoon light. The bell has rung. Students stream out. The three friends split at the gate.
 JEFF: "I have to get home early. Mama needs me."
@@ -103,9 +103,9 @@ SFX: "TAP TAP"
 **3. SMALL.** Far down the school wall, a tall, slender boy leans alone with his hands in his pockets and earbuds in. Nobody looks at him.
 
 **4. MEDIUM.** Close up on him. Long dark emo hair over one eye, a small nose piercing, tattoos down his right arm, a spiked belt and stacks of bracelets. He wears the same blue school shirt and khaki pants as everyone else, but worn the punk way.
-CAPTION: "Jared Callao. Spikes outside, quiet inside."
+CAPTION: "Jestoni Ching. Spikes outside, quiet inside."
 
-**5. LARGE.** A huge shadow falls over Jared. He pulls out one earbud and looks up. Dan Macabebe stands in front of him, blocking the whole path.
+**5. LARGE.** A huge shadow falls over Jestoni. He pulls out one earbud and looks up. Dan Macabebe stands in front of him, blocking the whole path.
 CAPTION: "Dan Macabebe. Big. Loud. Allergic to being told no."
 DAN: "Well, well. Still wearing your costume, freak?"
 
@@ -114,35 +114,35 @@ DAN: "Well, well. Still wearing your costume, freak?"
 ## Page 16 (5 panels): The bully
 Layout: a large panel and a tall panel, two small panels, a wide panel at the bottom.
 
-**1. LARGE.** Dan shoves Jared back against the wall with one hand on his chest.
+**1. LARGE.** Dan shoves Jestoni back against the wall with one hand on his chest.
 DAN: "Nice hair. Nice nose ring. Who are you trying to scare?"
-JARED: "Get off me."
+JESTONI: "Get off me."
 
-**2. TALL.** Jared's face close up. Cold, calm eyes behind the hair. His jaw is set. He does not fight back.
+**2. TALL.** Jestoni's face close up. Cold, calm eyes behind the hair. His jaw is set. He does not fight back.
 
-**3. SMALL.** Jared tries to walk away. Dan grabs his bag strap and yanks him back.
+**3. SMALL.** Jestoni tries to walk away. Dan grabs his bag strap and yanks him back.
 SFX: "YANK"
 
-**4. SMALL.** Dan shoves Jared down. Jared catches himself on his arm and scrapes it on the ground.
+**4. SMALL.** Dan shoves Jestoni down. Jestoni catches himself on his arm and scrapes it on the ground.
 SFX: "THUD"
 
-**5. WIDE.** Wide shot of the path. Dan towering over Jared on the ground. A few students walk past in the background, look the other way, and keep walking. No one stops.
-Art note: show the shoving and the cruelty, but nothing graphic. Jared only gets slight bruises. The point is that he is alone and nobody helps.
+**5. WIDE.** Wide shot of the path. Dan towering over Jestoni on the ground. A few students walk past in the background, look the other way, and keep walking. No one stops.
+Art note: show the shoving and the cruelty, but nothing graphic. Jestoni only gets slight bruises. The point is that he is alone and nobody helps.
 
 ---
 
 ## Page 17 (4 panels): No one helps
 Layout: two small panels, a wide panel, a large panel at the bottom.
 
-**1. SMALL.** Dan rips one of Jared's bracelets off his wrist.
+**1. SMALL.** Dan rips one of Jestoni's bracelets off his wrist.
 SFX: "SNAP"
 
-**2. SMALL.** Jared on the ground, still. He does not cry out. He just stares.
+**2. SMALL.** Jestoni on the ground, still. He does not cry out. He just stares.
 
 **3. WIDE.** Dan walks away with his arms behind his head, laughing. The laughter fills the empty street.
 DAN: "Go cry about it, freak!"
 
-**4. LARGE.** Jared alone on the ground. He picks up the broken bracelet. A small scrape on his cheek, a fresh bruise on his forearm. His hands shake, but he says nothing and does not look around for help.
+**4. LARGE.** Jestoni alone on the ground. He picks up the broken bracelet. A small scrape on his cheek, a fresh bruise on his forearm. His hands shake, but he says nothing and does not look around for help.
 SFX: "SHAKE SHAKE"
 
 ---
@@ -150,20 +150,20 @@ SFX: "SHAKE SHAKE"
 ## Page 18 (5 panels): The walk home
 Layout: wide panel, two small panels, a medium panel, a large panel at the bottom.
 
-**1. WIDE.** Jared walks home along a quiet road at dusk, earbuds in, bag over his shoulder, his long shadow stretched behind him. The road is lined with old trees.
+**1. WIDE.** Jestoni walks home along a quiet road at dusk, earbuds in, bag over his shoulder, his long shadow stretched behind him. The road is lined with old trees.
 
-**2. SMALL.** Jared touches the scrape on his cheek and looks at his fingers.
-JARED (thinking): "It doesn't even hurt."
+**2. SMALL.** Jestoni touches the scrape on his cheek and looks at his fingers.
+JESTONI (thinking): "It doesn't even hurt."
 
-**3. SMALL.** Jared slows down. His steps get heavier, and he stares at the road.
-JARED (thinking): "Not like what's waiting at home."
+**3. SMALL.** Jestoni slows down. His steps get heavier, and he stares at the road.
+JESTONI (thinking): "Not like what's waiting at home."
 
 **4. MEDIUM.** A memory panel, drawn in washed gray tones: a dark kitchen, a table crowded with empty bottles, a man's shadow on the wall, and a woman's trembling hands gripping the edge of a sink. Nothing violent is shown, only fear.
 CAPTION: "At home there is a father who drinks, and a mother who is afraid."
 DAD (from the memory, muffled): "WHERE'S MY DINNER?!"
 
-**5. LARGE.** Jared stops, picks up a stone, and throws it as hard as he can toward a huge old balete tree at the side of the road, with a long, silent, angry shout.
-JARED: "AAAAARGH!"
+**5. LARGE.** Jestoni stops, picks up a stone, and throws it as hard as he can toward a huge old balete tree at the side of the road, with a long, silent, angry shout.
+JESTONI: "AAAAARGH!"
 SFX: "FWOOSH"
 Art note: do not show any violence at home, ever, on these pages. Fear, sound and shadow only.
 
@@ -175,13 +175,13 @@ Layout: wide panel, two small panels, a large panel at the bottom.
 **1. WIDE.** The stone hits the trunk of the old balete tree.
 SFX: "TOK!"
 
-**2. SMALL.** Jared, already walking away, staring at his empty hand. He does not feel better.
-JARED: "...That didn't help."
+**2. SMALL.** Jestoni, already walking away, staring at his empty hand. He does not feel better.
+JESTONI: "...That didn't help."
 
 **3. SMALL.** Behind him, the tree is still. Then the dark between the roots seems to breathe. A leaf falls. The wind stops. The air turns cold.
 SFX: "...TIBOK"
 
-**4. LARGE.** High in the branches, two red eyes open. A long, thin, shadowy figure curls around the branch, a crooked grin full of teeth. It looks down at Jared's back as he walks away.
+**4. LARGE.** High in the branches, two red eyes open. A long, thin, shadowy figure curls around the branch, a crooked grin full of teeth. It looks down at Jestoni's back as he walks away.
 CAPTION: "The Agta. A hundred years of sleep, and a very bad mood."
 AGTA: "Oh... what a delicious little hate."
 Art note: DRAFT. The Agta is a mean spirited demon like spirit that preys on hatred and amplifies it. The design is a to do (see the todo list). Keep it a dark shape with red eyes for now.

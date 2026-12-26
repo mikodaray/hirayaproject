@@ -147,57 +147,57 @@ Panel 2 (small): The three wave and head off in different directions. Lettering:
 
 Panel 3 (small): Far down the school wall, a tall, slender boy leans alone with his hands in his pockets and earbuds in. Nobody looks at him.
 
-Panel 4 (medium): Close up on him. Long dark emo hair over one eye, a small nose piercing, tattoos down his right arm, a spiked belt and stacks of bracelets. He wears the same blue school shirt and khaki pants as everyone else, but worn the punk way. Lettering: caption box reads "Jared Callao. Spikes outside, quiet inside.".
+Panel 4 (medium): Close up on him. Long dark emo hair over one eye, a small nose piercing, tattoos down his right arm, a spiked belt and stacks of bracelets. He wears the same blue school shirt and khaki pants as everyone else, but worn the punk way. Lettering: caption box reads "Jestoni Ching. Spikes outside, quiet inside.".
 
-Panel 5 (large): A huge shadow falls over Jared. He pulls out one earbud and looks up. Dan Macabebe stands in front of him, blocking the whole path. Lettering: caption box reads "Dan Macabebe. Big. Loud. Allergic to being told no."; speech bubble from Dan reads "Well, well. Still wearing your costume, freak?".
+Panel 5 (large): A huge shadow falls over Jestoni. He pulls out one earbud and looks up. Dan Macabebe stands in front of him, blocking the whole path. Lettering: caption box reads "Dan Macabebe. Big. Loud. Allergic to being told no."; speech bubble from Dan reads "Well, well. Still wearing your costume, freak?".
 
 ## Page 12 (5 panels): The bully
 Layout: a large panel and a tall panel, two small panels, a wide panel at the bottom.
 
-Panel 1 (large): Dan shoves Jared back against the wall with one hand on his chest. Lettering: speech bubble from Dan reads "Nice hair. Nice nose ring. Who are you trying to scare?"; speech bubble from Jared reads "Get off me.".
+Panel 1 (large): Dan shoves Jestoni back against the wall with one hand on his chest. Lettering: speech bubble from Dan reads "Nice hair. Nice nose ring. Who are you trying to scare?"; speech bubble from Jestoni reads "Get off me.".
 
-Panel 2 (tall): Jared's face close up. Cold, calm eyes behind the hair. His jaw is set. He does not fight back.
+Panel 2 (tall): Jestoni's face close up. Cold, calm eyes behind the hair. His jaw is set. He does not fight back.
 
-Panel 3 (small): Jared tries to walk away. Dan grabs his bag strap and yanks him back. Lettering: sound effect lettering reads "YANK".
+Panel 3 (small): Jestoni tries to walk away. Dan grabs his bag strap and yanks him back. Lettering: sound effect lettering reads "YANK".
 
-Panel 4 (small): Dan shoves Jared down. Jared catches himself on his arm and scrapes it on the ground. Lettering: sound effect lettering reads "THUD".
+Panel 4 (small): Dan shoves Jestoni down. Jestoni catches himself on his arm and scrapes it on the ground. Lettering: sound effect lettering reads "THUD".
 
-Panel 5 (wide): Wide shot of the path. Dan towering over Jared on the ground. A few students walk past in the background, look the other way, and keep walking. No one stops. Note: show the shoving and the cruelty, but nothing graphic. Jared only gets slight bruises. The point is that he is alone and nobody helps.
+Panel 5 (wide): Wide shot of the path. Dan towering over Jestoni on the ground. A few students walk past in the background, look the other way, and keep walking. No one stops. Note: show the shoving and the cruelty, but nothing graphic. Jestoni only gets slight bruises. The point is that he is alone and nobody helps.
 
 ## Page 13 (4 panels): No one helps
 Layout: two small panels, a wide panel, a large panel at the bottom.
 
-Panel 1 (small): Dan rips one of Jared's bracelets off his wrist. Lettering: sound effect lettering reads "SNAP".
+Panel 1 (small): Dan rips one of Jestoni's bracelets off his wrist. Lettering: sound effect lettering reads "SNAP".
 
-Panel 2 (small): Jared on the ground, still. He does not cry out. He just stares.
+Panel 2 (small): Jestoni on the ground, still. He does not cry out. He just stares.
 
 Panel 3 (wide): Dan walks away with his arms behind his head, laughing. The laughter fills the empty street. Lettering: speech bubble from Dan reads "Go cry about it, freak!".
 
-Panel 4 (large): Jared alone on the ground. He picks up the broken bracelet. A small scrape on his cheek, a fresh bruise on his forearm. His hands shake, but he says nothing and does not look around for help. Lettering: sound effect lettering reads "SHAKE SHAKE".
+Panel 4 (large): Jestoni alone on the ground. He picks up the broken bracelet. A small scrape on his cheek, a fresh bruise on his forearm. His hands shake, but he says nothing and does not look around for help. Lettering: sound effect lettering reads "SHAKE SHAKE".
 
 ## Page 14 (5 panels): The walk home
 Layout: wide panel, two small panels, a medium panel, a large panel at the bottom.
 
-Panel 1 (wide): Jared walks home along a quiet road at dusk, earbuds in, bag over his shoulder, his long shadow stretched behind him. The road is lined with old trees.
+Panel 1 (wide): Jestoni walks home along a quiet road at dusk, earbuds in, bag over his shoulder, his long shadow stretched behind him. The road is lined with old trees.
 
-Panel 2 (small): Jared touches the scrape on his cheek and looks at his fingers. Lettering: thought bubble from Jared reads "It doesn't even hurt.".
+Panel 2 (small): Jestoni touches the scrape on his cheek and looks at his fingers. Lettering: thought bubble from Jestoni reads "It doesn't even hurt.".
 
-Panel 3 (small): Jared slows down. His steps get heavier, and he stares at the road. Lettering: thought bubble from Jared reads "Not like what's waiting at home.".
+Panel 3 (small): Jestoni slows down. His steps get heavier, and he stares at the road. Lettering: thought bubble from Jestoni reads "Not like what's waiting at home.".
 
-Panel 4 (medium): A memory panel, drawn in washed gray tones: a dark kitchen, a table crowded with empty bottles, a man's shadow on the wall, and a woman's trembling hands gripping the edge of a sink. Nothing violent is shown, only fear. Lettering: caption box reads "At home there is a father who drinks, and a mother who is afraid."; speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Jared's father, from the memory, muffled), reads "WHERE'S MY DINNER?!".
+Panel 4 (medium): A memory panel, drawn in washed gray tones: a dark kitchen, a table crowded with empty bottles, a man's shadow on the wall, and a woman's trembling hands gripping the edge of a sink. Nothing violent is shown, only fear. Lettering: caption box reads "At home there is a father who drinks, and a mother who is afraid."; speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Jestoni's father, from the memory, muffled), reads "WHERE'S MY DINNER?!".
 
-Panel 5 (large): Jared stops, picks up a stone, and throws it as hard as he can toward a huge old balete tree at the side of the road, with a long, silent, angry shout. Lettering: speech bubble from Jared reads "AAAAARGH!"; sound effect lettering reads "FWOOSH". Note: do not show any violence at home, ever, on these pages. Fear, sound and shadow only.
+Panel 5 (large): Jestoni stops, picks up a stone, and throws it as hard as he can toward a huge old balete tree at the side of the road, with a long, silent, angry shout. Lettering: speech bubble from Jestoni reads "AAAAARGH!"; sound effect lettering reads "FWOOSH". Note: do not show any violence at home, ever, on these pages. Fear, sound and shadow only.
 
 ## Page 15 (4 panels): The Agta
 Layout: wide panel, two small panels, a large panel at the bottom.
 
 Panel 1 (wide): The stone hits the trunk of the old balete tree. Lettering: sound effect lettering reads "TOK!".
 
-Panel 2 (small): Jared, already walking away, staring at his empty hand. He does not feel better. Lettering: speech bubble from Jared reads "...That didn't help.".
+Panel 2 (small): Jestoni, already walking away, staring at his empty hand. He does not feel better. Lettering: speech bubble from Jestoni reads "...That didn't help.".
 
 Panel 3 (small): Behind him, the tree is still. Then the dark between the roots seems to breathe. A leaf falls. The wind stops. The air turns cold. Lettering: sound effect lettering reads "...TIBOK".
 
-Panel 4 (large): High in the branches, two red eyes open. A long, thin, shadowy figure curls around the branch, a crooked grin full of teeth. It looks down at Jared's back as he walks away. Lettering: caption box reads "The Agta. A hundred years of sleep, and a very bad mood."; speech bubble from the Agta reads "Oh... what a delicious little hate.". Note: The Agta is a mean spirited demon like spirit that preys on hatred and amplifies it. Keep it a dark shape with red eyes for now.
+Panel 4 (large): High in the branches, two red eyes open. A long, thin, shadowy figure curls around the branch, a crooked grin full of teeth. It looks down at Jestoni's back as he walks away. Lettering: caption box reads "The Agta. A hundred years of sleep, and a very bad mood."; speech bubble from the Agta reads "Oh... what a delicious little hate.". Note: The Agta is a mean spirited demon like spirit that preys on hatred and amplifies it. Keep it a dark shape with red eyes for now.
 
 ## Page 16 (5 panels): Jeff comes home
 Layout: wide panel, two small panels, two medium panels at the bottom.
@@ -288,56 +288,56 @@ Panel 3 (small): Papa, with a fond look. Lettering: speech bubble from Papa read
 
 Panel 4 (large): Papa reaches in and turns the key. The jeepney's engine roars to life, its headlights blazing. Father and son look at the machine, then at each other, with the same grin. Lettering: speech bubble from Papa reads "Finish the engine first. Then the sticks."; sound effect lettering reads "VROOOOM". Note: Papa pauses for a second and looks out toward the dark street, as if he felt something. Then he shakes it off. A hint that Babaylan senses never fully retire.
 
-## Page 23 (5 panels): Jared at home
+## Page 23 (5 panels): Jestoni at home
 Layout: wide panel, two small panels, two medium panels at the bottom.
 
-Panel 1 (wide): Night. A small, narrow house with one dim upstairs window. Inside, Jared's room: band posters, a desk lamp, a notebook, a cracked mirror. The broken bracelet lies on the desk. Lettering: caption box reads "Jared's house.".
+Panel 1 (wide): Night. A small, narrow house with one dim upstairs window. Inside, Jestoni's room: band posters, a desk lamp, a notebook, a cracked mirror. The broken bracelet lies on the desk. Lettering: caption box reads "Jestoni's house.".
 
-Panel 2 (small): Jared sits at the desk with headphones around his neck, opens the notebook, and tries to draw.
+Panel 2 (small): Jestoni sits at the desk with headphones around his neck, opens the notebook, and tries to draw.
 
-Panel 3 (small): From downstairs, the muffled sound of a TV and a man's slurred shouting. We only see the floor and a thin line of light under the door. Lettering: speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Jared's father, muffled, from downstairs), reads "WHERE'S MY DINNER?!"; sound effect lettering reads "CRASH".
+Panel 3 (small): From downstairs, the muffled sound of a TV and a man's slurred shouting. We only see the floor and a thin line of light under the door. Lettering: speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Jestoni's father, muffled, from downstairs), reads "WHERE'S MY DINNER?!"; sound effect lettering reads "CRASH".
 
-Panel 4 (medium): Jared puts the headphones on and presses them against his ears, eyes squeezed shut, the veins in his temples showing. Lettering: sound effect lettering reads "THROB THROB".
+Panel 4 (medium): Jestoni puts the headphones on and presses them against his ears, eyes squeezed shut, the veins in his temples showing. Lettering: sound effect lettering reads "THROB THROB".
 
-Panel 5 (medium): Through the headphones, a small, frightened voice from downstairs. Jared's fist closes on the pencil and it snaps. Lettering: speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Mama, muffled, from downstairs), reads "Please... lower your voice..."; sound effect lettering reads "SNAP". Note: nothing violent is shown here either. Sound, shadow and Jared's face only.
+Panel 5 (medium): Through the headphones, a small, frightened voice from downstairs. Jestoni's fist closes on the pencil and it snaps. Lettering: speech bubble with a jagged or wavy tail that points off panel, the speaker is NOT shown (Mama, muffled, from downstairs), reads "Please... lower your voice..."; sound effect lettering reads "SNAP". Note: nothing violent is shown here either. Sound, shadow and Jestoni's face only.
 
-## Page 24 (4 panels): What Jared tells himself
+## Page 24 (4 panels): What Jestoni tells himself
 Layout: large panel, two small panels, a wide panel at the bottom.
 
-Panel 1 (large): Jared sits on the edge of his bed, staring at the broken bracelet in his palm. His reflection in the cracked mirror is split in two. Lettering: speech bubble from Jared (muttering) reads "I'm taller than him now. I could stop him.".
+Panel 1 (large): Jestoni sits on the edge of his bed, staring at the broken bracelet in his palm. His reflection in the cracked mirror is split in two. Lettering: speech bubble from Jestoni (muttering) reads "I'm taller than him now. I could stop him.".
 
-Panel 2 (small): Jared, looking away. Lettering: speech bubble from Jared reads "But every time, I just... stand there.".
+Panel 2 (small): Jestoni, looking away. Lettering: speech bubble from Jestoni reads "But every time, I just... stand there.".
 
-Panel 3 (small): Jared, jaw tight. Lettering: speech bubble from Jared reads "I can't even stand up to Dan. How am I supposed to stand up to him?".
+Panel 3 (small): Jestoni, jaw tight. Lettering: speech bubble from Jestoni reads "I can't even stand up to Dan. How am I supposed to stand up to him?".
 
-Panel 4 (wide): Jared clenches his fist on his knee. The lamp flickers. Behind him, the curtain stirs, though the window is closed. Lettering: speech bubble from Jared reads "I hate this. I hate him. I hate that I can't do anything."; sound effect lettering reads "THROB".
+Panel 4 (wide): Jestoni clenches his fist on his knee. The lamp flickers. Behind him, the curtain stirs, though the window is closed. Lettering: speech bubble from Jestoni reads "I hate this. I hate him. I hate that I can't do anything."; sound effect lettering reads "THROB".
 
 ## Page 25 (4 panels): The watcher
 Layout: wide panel, two small panels, a large panel at the bottom.
 
-Panel 1 (wide): Jared's house from outside at night, one window lit. A huge old tree stands beside it, its branches reaching toward the roof.
+Panel 1 (wide): Jestoni's house from outside at night, one window lit. A huge old tree stands beside it, its branches reaching toward the roof.
 
 Panel 2 (small): A branch bends. Two red eyes open in the leaves.
 
-Panel 3 (small): The Agta, crouched on the branch outside Jared's window, tilts its head and sniffs the air. Lettering: sound effect lettering reads "SNIFF".
+Panel 3 (small): The Agta, crouched on the branch outside Jestoni's window, tilts its head and sniffs the air. Lettering: sound effect lettering reads "SNIFF".
 
-Panel 4 (large): Close up of the Agta's grin, with the lit window of Jared's room reflected in its red eyes. Through the glass, Jared is a tiny figure on the edge of his bed. Lettering: speech bubble from the Agta reads "I can feel it from here. The anger. The shame. So much hate, for a boy who has so little."; a second, smaller speech bubble from the Agta reads "Let me help you with that.".
+Panel 4 (large): Close up of the Agta's grin, with the lit window of Jestoni's room reflected in its red eyes. Through the glass, Jestoni is a tiny figure on the edge of his bed. Lettering: speech bubble from the Agta reads "I can feel it from here. The anger. The shame. So much hate, for a boy who has so little."; a second, smaller speech bubble from the Agta reads "Let me help you with that.".
 
 ## Page 26 (4 panels): Lights out
 Layout: two small panels, a wide panel, a large panel at the bottom.
 
-Panel 1 (small): Jared rubs his eyes and closes the notebook. Lettering: speech bubble from Jared reads "Just sleep. Tomorrow's the same anyway.".
+Panel 1 (small): Jestoni rubs his eyes and closes the notebook. Lettering: speech bubble from Jestoni reads "Just sleep. Tomorrow's the same anyway.".
 
 Panel 2 (small): He takes off his spiked belt and bracelets and sets them on the desk one by one. Without them, he looks a lot younger.
 
-Panel 3 (wide): Jared crosses the room and stops by the door, next to the light switch. Downstairs, the shouting has stopped. The house is quiet.
+Panel 3 (wide): Jestoni crosses the room and stops by the door, next to the light switch. Downstairs, the shouting has stopped. The house is quiet.
 
-Panel 4 (large): Jared, standing by the switch with one hand raised. His shadow stretches long across the wall behind him. In the dark window, behind his reflection, two red eyes. Lettering: speech bubble from Jared (quietly, toward the floor) reads "Good night, Ma.".
+Panel 4 (large): Jestoni, standing by the switch with one hand raised. His shadow stretches long across the wall behind him. In the dark window, behind his reflection, two red eyes. Lettering: speech bubble from Jestoni (quietly, toward the floor) reads "Good night, Ma.".
 
 ## Page 27 (5 panels): The merge
 Layout: wide panel, three small panels, a large panel at the bottom.
 
-Panel 1 (wide): Jared's hand flips the switch. The room goes black. Jared stands in the dark, not moving yet. Lettering: sound effect lettering reads "CLICK".
+Panel 1 (wide): Jestoni's hand flips the switch. The room goes black. Jestoni stands in the dark, not moving yet. Lettering: sound effect lettering reads "CLICK".
 
 Panel 2 (small): Moonlight through the window. The curtain waves.
 
@@ -345,62 +345,62 @@ Panel 3 (small): The tree outside rattles. The branch where the Agta sat is empt
 
 Panel 4 (small): A dark shape launches from the branch, arms wide. Lettering: sound effect lettering reads "SWOOSH".
 
-Panel 5 (large): The Agta flies through the window like smoke, the glass stays whole, and dives into the long shadow on the floor behind Jared. The shadow ripples. For one second, the shadow has red eyes. Jared, still standing in the dark, notices nothing. Lettering: sound effect lettering reads "ZUUUUM". Note: This is the scary beat of the chapter, so use a lot of black.
+Panel 5 (large): The Agta flies through the window like smoke, the glass stays whole, and dives into the long shadow on the floor behind Jestoni. The shadow ripples. For one second, the shadow has red eyes. Jestoni, still standing in the dark, notices nothing. Lettering: sound effect lettering reads "ZUUUUM". Note: This is the scary beat of the chapter, so use a lot of black.
 
 ## Page 28 (5 panels): Sleep
 Layout: wide panel, two small panels, a wide panel, a large panel at the bottom.
 
-Panel 1 (wide): Jared's shadow on the floor, in the moonlight. It is a little too long and a little too dark, and its shape does not quite match Jared's.
+Panel 1 (wide): Jestoni's shadow on the floor, in the moonlight. It is a little too long and a little too dark, and its shape does not quite match Jestoni's.
 
-Panel 2 (small): Jared lies down on the bed, tired. Lettering: speech bubble from Jared reads "Why am I so tired all of a sudden...".
+Panel 2 (small): Jestoni lies down on the bed, tired. Lettering: speech bubble from Jestoni reads "Why am I so tired all of a sudden...".
 
 Panel 3 (small): He pulls the blanket up to his chin.
 
 Panel 4 (wide): His eyes close. His breathing slows. Lettering: sound effect lettering reads "ZZZ".
 
-Panel 5 (large): A pure black panel. Far in the center, one tiny faint light, a glimmer of dawn, grows slowly brighter. Lettering: caption box reads "And so Jared dreamed.". Note: the light is the banaag, the first glimmer (the chapter title). The dream sequence starts here.
+Panel 5 (large): A pure black panel. Far in the center, one tiny faint light, a glimmer of dawn, grows slowly brighter. Lettering: caption box reads "And so Jestoni dreamed.". Note: the light is the banaag, the first glimmer (the chapter title). The dream sequence starts here.
 
 ## Page 29 (4 panels): The dream
 Layout: wide panel, two small panels, a large panel at the bottom.
 
-Panel 1 (wide): Jared opens his eyes inside the dream. He stands in his own kitchen, but everything is gray and stretched, the ceiling too high, the table too long. Empty bottles cover the table. Lettering: caption box reads "In the dream, the house was bigger. Or he was smaller.".
+Panel 1 (wide): Jestoni opens his eyes inside the dream. He stands in his own kitchen, but everything is gray and stretched, the ceiling too high, the table too long. Empty bottles cover the table. Lettering: caption box reads "In the dream, the house was bigger. Or he was smaller.".
 
-Panel 2 (small): Jared looks at his hands. They are a child's hands. He is seven years old again, in pajamas.
+Panel 2 (small): Jestoni looks at his hands. They are a child's hands. He is seven years old again, in pajamas.
 
 Panel 3 (small): A huge man's shadow fills the wall above him. No face, only the shadow and a bottle in its hand. Lettering: sound effect lettering reads "THUD THUD".
 
-Panel 4 (large): Little Jared backs into a corner under the giant shadow, arms over his head. The floor behind him is cracking open into pure black. Lettering: speech bubble from Jared reads "Stop... please stop...". Note: no violence is shown. The father is only a shadow. This is a memory turned into a nightmare.
+Panel 4 (large): Little Jestoni backs into a corner under the giant shadow, arms over his head. The floor behind him is cracking open into pure black. Lettering: speech bubble from Jestoni reads "Stop... please stop...". Note: no violence is shown. The father is only a shadow. This is a memory turned into a nightmare.
 
 ## Page 30 (5 panels): The offer
 Layout: two small panels, a wide panel, two medium panels at the bottom.
 
-Panel 1 (small): A long thin hand reaches out of the black crack in the floor and rests on little Jared's shoulder.
+Panel 1 (small): A long thin hand reaches out of the black crack in the floor and rests on little Jestoni's shoulder.
 
-Panel 2 (small): Little Jared turns. Two glowing eyes and a crooked grin float in the dark behind him. Lettering: speech bubble from the Agta reads "Poor little thing. Always the small one.".
+Panel 2 (small): Little Jestoni turns. Two glowing eyes and a crooked grin float in the dark behind him. Lettering: speech bubble from the Agta reads "Poor little thing. Always the small one.".
 
 Panel 3 (wide): The Agta rises behind him, long and thin, its arms wrapping the corner like smoke. The giant shadow of the father freezes on the wall. Lettering: speech bubble from the Agta reads "You hate him. You hate the big boy at school. You hate yourself most of all. I can taste it.".
 
-Panel 4 (medium): Little Jared, trembling, but looking up at the Agta. Lettering: speech bubble from Jared reads "Who are you?"; speech bubble from the Agta reads "A friend who was asleep. You woke me with a stone.".
+Panel 4 (medium): Little Jestoni, trembling, but looking up at the Agta. Lettering: speech bubble from Jestoni reads "Who are you?"; speech bubble from the Agta reads "A friend who was asleep. You woke me with a stone.".
 
 Panel 5 (medium): The Agta holds out its long hand, palm up. A small black flame burns in it. Lettering: speech bubble from the Agta reads "Give me the hate. I will make you tall.".
 
 ## Page 31 (full page SPLASH): The deal
 Layout: one full page image.
 
-Panel 1 (large): Splash page. Jared, grown again and standing tall, takes the black flame. His shadow rises behind him as the huge grinning Agta, many times his size, its arms spread across the whole page. The father's shadow is small now, and it shrinks at the edge of the page. Lettering: caption box reads "And Jared, who had never been tall enough, said yes."; speech bubble from Jared reads "...Make them stop."; sound effect lettering reads "FWOOOM". Note: one page image, the grand event of the middle of the chapter. Heavy black, the eyes and the grin are the only white.
+Panel 1 (large): Splash page. Jestoni, grown again and standing tall, takes the black flame. His shadow rises behind him as the huge grinning Agta, many times his size, its arms spread across the whole page. The father's shadow is small now, and it shrinks at the edge of the page. Lettering: caption box reads "And Jestoni, who had never been tall enough, said yes."; speech bubble from Jestoni reads "...Make them stop."; sound effect lettering reads "FWOOOM". Note: one page image, the grand event of the middle of the chapter. Heavy black, the eyes and the grin are the only white.
 
 ## Page 32 (5 panels): Morning
 Layout: wide panel, two small panels, two medium panels at the bottom.
 
-Panel 1 (wide): Morning light in Jared's room. He sits up in bed, wide awake. The room looks the same. The broken bracelet is on the desk. Lettering: sound effect lettering reads "TIK TAK".
+Panel 1 (wide): Morning light in Jestoni's room. He sits up in bed, wide awake. The room looks the same. The broken bracelet is on the desk. Lettering: sound effect lettering reads "TIK TAK".
 
-Panel 2 (small): Jared touches his cheek. The scrape is gone. Lettering: thought bubble from Jared reads "It doesn't hurt. Nothing hurts.".
+Panel 2 (small): Jestoni touches his cheek. The scrape is gone. Lettering: thought bubble from Jestoni reads "It doesn't hurt. Nothing hurts.".
 
 Panel 3 (small): He puts on his spiked belt and bracelets. His shadow on the wall puts them on half a second late.
 
-Panel 4 (medium): Downstairs. His mother at the sink with her back turned, a plate of fried egg and rice waiting on the table. The father is not in the room, only his snoring from the sofa off panel. Lettering: speech bubble from Mama reads "Jared? You're up early. Eat first."; sound effect lettering reads "ZZZ".
+Panel 4 (medium): Downstairs. His mother at the sink with her back turned, a plate of fried egg and rice waiting on the table. The father is not in the room, only his snoring from the sofa off panel. Lettering: speech bubble from Mama reads "Jestoni? You're up early. Eat first."; sound effect lettering reads "ZZZ".
 
-Panel 5 (medium): Jared at the door, looking back at her. For one panel he is just a tired boy who loves his mother. Lettering: speech bubble from Jared reads "I'll be okay today, Ma.". Note: Jared's mother is seen only from behind or in part. Her design is open.
+Panel 5 (medium): Jestoni at the door, looking back at her. For one panel he is just a tired boy who loves his mother. Lettering: speech bubble from Jestoni reads "I'll be okay today, Ma.". Note: Jestoni's mother is seen only from behind or in part. Her design is open.
 
 ## Page 33 (5 panels): The necklace
 Layout: wide panel, two small panels, a large panel and a small panel at the bottom.
@@ -426,7 +426,7 @@ Panel 3 (small): Jeff rubs his chest where the necklace sits. Lettering: thought
 
 Panel 4 (small): Nikki and her friends pass them at the gate. Nikki flicks her hair and does not look at Jeff. Her friends wave at him behind her back. Lettering: speech bubble from Nikki reads "Morning, weirdo.".
 
-Panel 5 (medium): By the gate, Jared walks in alone, hands in his pockets. Students make room without knowing why. His shadow is longer than it should be in the morning sun. Lettering: sound effect lettering reads "TIBOK".
+Panel 5 (medium): By the gate, Jestoni walks in alone, hands in his pockets. Students make room without knowing why. His shadow is longer than it should be in the morning sun. Lettering: sound effect lettering reads "TIBOK".
 
 ## Page 35 (5 panels): Sir Archie's question
 Layout: wide panel, two small panels, a medium panel and a small panel at the bottom.
@@ -439,7 +439,7 @@ Panel 3 (small): Nikki, chin on her hand. Lettering: speech bubble from Nikki re
 
 Panel 4 (medium): Sir Archie, with his storyteller eyes. Lettering: speech bubble from Sir Archie reads "The Agta. Tall, dark, fond of old trees. They say it sleeps for years. They say you should never throw things at its house.".
 
-Panel 5 (small): At the back of the room, Jared, staring at his desk. His fist tightens.
+Panel 5 (small): At the back of the room, Jestoni, staring at his desk. His fist tightens.
 
 ## Page 36 (4 panels): What it eats
 Layout: two small panels, a wide panel, a large panel at the bottom.
@@ -450,68 +450,68 @@ Panel 2 (small): Sir Archie sips his coffee. Lettering: speech bubble from Sir A
 
 Panel 3 (wide): The class laughs nervously. The ceiling fan slows for a second, then spins again. Lettering: sound effect lettering reads "WUP... WUP... WUP".
 
-Panel 4 (large): Sir Archie looks straight at the back of the room, over his glasses. Jared looks up. For a moment the two lock eyes. Behind Jared, his shadow on the wall is turned the wrong way, facing the teacher. Lettering: thought bubble from Sir Archie reads "...Hm.". Note: a hint that Sir Archie sees more than a teacher should.
+Panel 4 (large): Sir Archie looks straight at the back of the room, over his glasses. Jestoni looks up. For a moment the two lock eyes. Behind Jestoni, his shadow on the wall is turned the wrong way, facing the teacher. Lettering: thought bubble from Sir Archie reads "...Hm.". Note: a hint that Sir Archie sees more than a teacher should.
 
 ## Page 37 (5 panels): Dan again
 Layout: wide panel, two small panels, two medium panels at the bottom.
 
 Panel 1 (wide): After class, the same path along the school wall. Dan Macabebe waits with two friends, cracking his knuckles. Lettering: speech bubble from Dan reads "There's my favorite freak.".
 
-Panel 2 (small): Jared keeps walking with his head down.
+Panel 2 (small): Jestoni keeps walking with his head down.
 
-Panel 3 (small): Dan's hand lands on Jared's chest and stops him. Lettering: speech bubble from Dan reads "I'm talking to you.".
+Panel 3 (small): Dan's hand lands on Jestoni's chest and stops him. Lettering: speech bubble from Dan reads "I'm talking to you.".
 
-Panel 4 (medium): Jared lifts his head. Calm. Too calm. A small smile. Lettering: speech bubble from Jared reads "Take your hand off.".
+Panel 4 (medium): Jestoni lifts his head. Calm. Too calm. A small smile. Lettering: speech bubble from Jestoni reads "Take your hand off.".
 
-Panel 5 (medium): Dan laughs and winds up for a shove. On the ground, Jared's shadow has already raised its arm. Lettering: speech bubble from Dan reads "Or what?".
+Panel 5 (medium): Dan laughs and winds up for a shove. On the ground, Jestoni's shadow has already raised its arm. Lettering: speech bubble from Dan reads "Or what?".
 
 ## Page 38 (4 panels): Tall
 Layout: a tall panel and two small panels stacked beside it, a large panel at the bottom.
 
-Panel 1 (tall): Jared catches Dan's wrist in one hand. Dan's arm stops dead. Lettering: sound effect lettering reads "TAK".
+Panel 1 (tall): Jestoni catches Dan's wrist in one hand. Dan's arm stops dead. Lettering: sound effect lettering reads "TAK".
 
 Panel 2 (small): Dan's face, confused, trying to pull free. Lettering: speech bubble from Dan reads "H-hey. Let go.".
 
-Panel 3 (small): Jared's eye through his hair. The pupil is a thin white ring.
+Panel 3 (small): Jestoni's eye through his hair. The pupil is a thin white ring.
 
-Panel 4 (large): Jared lifts Dan off the ground by the wrist, with one arm. Dan's feet kick in the air. His two friends drop their bags and run. Jared's shadow on the wall is huge, long armed and grinning. Lettering: speech bubble from Jared reads "You said I was a freak."; speech bubble from the Agta (from the shadow) reads "Show him.".
+Panel 4 (large): Jestoni lifts Dan off the ground by the wrist, with one arm. Dan's feet kick in the air. His two friends drop their bags and run. Jestoni's shadow on the wall is huge, long armed and grinning. Lettering: speech bubble from Jestoni reads "You said I was a freak."; speech bubble from the Agta (from the shadow) reads "Show him.".
 
 ## Page 39 (5 panels): Too far
 Layout: two small panels, a wide panel, two medium panels at the bottom.
 
 Panel 1 (small): Dan, crying now, all the meanness gone. Lettering: speech bubble from Dan reads "I'm sorry! I'm sorry! Put me down!".
 
-Panel 2 (small): Jared's face twitches. A flash of the real Jared, scared of himself. Lettering: speech bubble from Jared reads "I... I don't...".
+Panel 2 (small): Jestoni's face twitches. A flash of the real Jestoni, scared of himself. Lettering: speech bubble from Jestoni reads "I... I don't...".
 
 Panel 3 (wide): Students at the end of the path stop and stare. Phones come out. Nobody steps forward. Lettering: sound effect lettering reads "BULONG BULONG".
 
-Panel 4 (medium): The shadow's long hand closes over Jared's own shoulder from behind, and his face goes blank again. Lettering: speech bubble from the Agta reads "Don't stop now. This is the best part.".
+Panel 4 (medium): The shadow's long hand closes over Jestoni's own shoulder from behind, and his face goes blank again. Lettering: speech bubble from the Agta reads "Don't stop now. This is the best part.".
 
 Panel 5 (medium): A voice from the end of the path. Jeff, with Hal and Mel behind him, the necklace bright against his shirt. Lettering: speech bubble from Jeff reads "That's enough.".
 
 ## Page 40 (5 panels): Jeff steps in, again
 Layout: wide panel, two small panels, a medium panel and a small panel at the bottom.
 
-Panel 1 (wide): Jeff walks down the path toward Jared, calm, hands open. Hal and Mel hang back. Nikki arrives behind the crowd and pushes through. Lettering: speech bubble from Hal reads "Jeff. Jeff. He is holding Dan like a grocery bag."; speech bubble from Mel reads "I see it.".
+Panel 1 (wide): Jeff walks down the path toward Jestoni, calm, hands open. Hal and Mel hang back. Nikki arrives behind the crowd and pushes through. Lettering: speech bubble from Hal reads "Jeff. Jeff. He is holding Dan like a grocery bag."; speech bubble from Mel reads "I see it.".
 
-Panel 2 (small): Jeff, eyes on Jared, not on Dan. Lettering: speech bubble from Jeff reads "Jared, right? Put him down. He's not worth it.".
+Panel 2 (small): Jeff, eyes on Jestoni, not on Dan. Lettering: speech bubble from Jeff reads "Jestoni, right? Put him down. He's not worth it.".
 
-Panel 3 (small): Jared's head turns slowly toward Jeff. Then the shadow's head turns too, a beat later.
+Panel 3 (small): Jestoni's head turns slowly toward Jeff. Then the shadow's head turns too, a beat later.
 
 Panel 4 (medium): The Agta's eyes open in the shadow on the wall and fix on the necklace. Lettering: speech bubble from the Agta reads "Oh. That light. I know that light."; sound effect lettering reads "KISLAP".
 
-Panel 5 (small): Jeff, looking at the wall, not at Jared. Lettering: thought bubble from Jeff reads "The shadow is looking at me.".
+Panel 5 (small): Jeff, looking at the wall, not at Jestoni. Lettering: thought bubble from Jeff reads "The shadow is looking at me.".
 
 ## Page 41 (4 panels): The drop
 Layout: two small panels, a wide panel, a large panel at the bottom.
 
-Panel 1 (small): Jared's hand opens. Dan falls. Lettering: sound effect lettering reads "THUD".
+Panel 1 (small): Jestoni's hand opens. Dan falls. Lettering: sound effect lettering reads "THUD".
 
-Panel 2 (small): Nikki grabs Dan by the collar and drags him backward, away from Jared. Lettering: speech bubble from Nikki reads "Move, you big idiot! Move!".
+Panel 2 (small): Nikki grabs Dan by the collar and drags him backward, away from Jestoni. Lettering: speech bubble from Nikki reads "Move, you big idiot! Move!".
 
-Panel 3 (wide): Dan scrambles away on hands and knees. Nikki stands between him and Jared for a second, shaking but not running. Lettering: speech bubble from Nikki reads "Victorio! Whatever you're doing, do it faster!".
+Panel 3 (wide): Dan scrambles away on hands and knees. Nikki stands between him and Jestoni for a second, shaking but not running. Lettering: speech bubble from Nikki reads "Victorio! Whatever you're doing, do it faster!".
 
-Panel 4 (large): Jared steps toward Jeff. With every step the shadow behind him peels off the wall and stands up, long and thin, twice as tall as the school wall. Lettering: speech bubble from the Agta reads "A child of the sun. Asleep, like I was. How lucky for me.".
+Panel 4 (large): Jestoni steps toward Jeff. With every step the shadow behind him peels off the wall and stands up, long and thin, twice as tall as the school wall. Lettering: speech bubble from the Agta reads "A child of the sun. Asleep, like I was. How lucky for me.".
 
 ## Page 42 (5 panels): Arnis
 Layout: wide panel, three small panels, a large panel at the bottom.
@@ -533,11 +533,11 @@ Panel 1 (small): Hal, hiding behind Mel, pointing. Lettering: speech bubble from
 
 Panel 2 (small): Mel, already taking his violin case off his back and holding it like a shield. Lettering: speech bubble from Mel reads "Stay behind me.".
 
-Panel 3 (wide): The smoke pulls back together. The Agta laughs, and the laugh comes out of Jared's mouth too. Lettering: speech bubble from the Agta reads "A stick. Against me. Your people have forgotten everything.".
+Panel 3 (wide): The smoke pulls back together. The Agta laughs, and the laugh comes out of Jestoni's mouth too. Lettering: speech bubble from the Agta reads "A stick. Against me. Your people have forgotten everything.".
 
-Panel 4 (medium): Jared, tears running down a blank face, his own voice small under the laugh. Lettering: speech bubble from Jared reads "Help... I can't make it stop...".
+Panel 4 (medium): Jestoni, tears running down a blank face, his own voice small under the laugh. Lettering: speech bubble from Jestoni reads "Help... I can't make it stop...".
 
-Panel 5 (medium): Jeff lowers the stick a little, looking at Jared and not at the monster. Lettering: speech bubble from Jeff reads "I hear you. Hold on.".
+Panel 5 (medium): Jeff lowers the stick a little, looking at Jestoni and not at the monster. Lettering: speech bubble from Jeff reads "I hear you. Hold on.".
 
 ## Page 44 (4 panels): The shadow spreads
 Layout: wide panel, two small panels, a large panel at the bottom.
@@ -548,7 +548,7 @@ Panel 2 (small): The crowd of students runs. Phones fall. The shadow slides unde
 
 Panel 3 (small): Hal looks down. His feet are sinking into the black as if it were water. Lettering: speech bubble from Hal reads "Mel. Mel. The floor is eating me.".
 
-Panel 4 (large): From above: a wide pool of black on the path. Jeff, Hal, Mel and Nikki are caught in it up to their knees, with Jared and the Agta standing at the center. Outside the pool the school is normal, sunny, and nobody there seems to see them anymore. Lettering: speech bubble from the Agta reads "Come. Let me show the sun child where the old ones live.".
+Panel 4 (large): From above: a wide pool of black on the path. Jeff, Hal, Mel and Nikki are caught in it up to their knees, with Jestoni and the Agta standing at the center. Outside the pool the school is normal, sunny, and nobody there seems to see them anymore. Lettering: speech bubble from the Agta reads "Come. Let me show the sun child where the old ones live.".
 
 ## Page 45 (5 panels): Pulled under
 Layout: three small panels, a wide panel, a large panel at the bottom.
@@ -557,9 +557,9 @@ Panel 1 (small): Mel grabs Hal by the back of the shirt with one hand and holds 
 
 Panel 2 (small): Nikki reaches out, and Jeff catches her wrist. The same catch as page 7, but this time to hold on. Lettering: speech bubble from Nikki reads "Don't you dare let go!".
 
-Panel 3 (small): Jeff reaches his other hand toward Jared. Lettering: speech bubble from Jeff reads "Jared! Take my hand!".
+Panel 3 (small): Jeff reaches his other hand toward Jestoni. Lettering: speech bubble from Jeff reads "Jestoni! Take my hand!".
 
-Panel 4 (wide): Jared's fingers stretch toward Jeff's. They almost touch. The Agta's long hand closes around Jared's arm and pulls him down first.
+Panel 4 (wide): Jestoni's fingers stretch toward Jeff's. They almost touch. The Agta's long hand closes around Jestoni's arm and pulls him down first.
 
 Panel 5 (large): The black closes over all of them. On the empty path, only the broken broom stick is left, rolling to a stop in the sun. Lettering: sound effect lettering reads "GLUP".
 
@@ -612,6 +612,6 @@ Panel 2 (small): Jeff's family home. In the carport, the carved charm on Papa's 
 
 Panel 3 (small): Papa's eyes, wide. The tired jeepney driver is gone. This is the face of a Babaylan. Lettering: speech bubble from Papa reads "Jeff.".
 
-Panel 4 (medium): In the other world, far above the four friends, the Agta crouches on a root with Jared limp under its arm, grinning down. Lettering: speech bubble from the Agta reads "Welcome home, sun child.".
+Panel 4 (medium): In the other world, far above the four friends, the Agta crouches on a root with Jestoni limp under its arm, grinning down. Lettering: speech bubble from the Agta reads "Welcome home, sun child.".
 
 Panel 5 (medium): Jeff looks up at it and tightens his grip on nothing. His stick is gone. The necklace glows once. Lettering: caption box reads "End of Chapter 1: Banaag."; speech bubble from Jeff reads "Give him back.".

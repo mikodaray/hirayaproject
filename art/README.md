@@ -78,14 +78,14 @@ art/references/combined/ holds the labeled combined reference images made by the
 summary.html has a comment box for every page group. Drafts autosave in the browser. "Save to repo" writes story-bible/commentary.json (needs a one time fine-grained token with Contents read and write on this repo only). Copy all and Download work without a token.
 
 ## Page prompts for the new arc
-Pages 11 to 28 in art/prompts/ch1-pages-all-with-dialogue.md are generated from the storyboard by tools/build-page-prompts.py. Run it again after the storyboard changes, then run tools/make-pages-bundle.py 1 28. New characters with no sheet (Jared, Dan, the Agta, Papa, Mama, the twins) use a written draft look inside tools/make-pages-bundle.py (NEWCAST) until their sheets exist.
+Pages 11 to 28 in art/prompts/ch1-pages-all-with-dialogue.md are generated from the storyboard by tools/build-page-prompts.py. Run it again after the storyboard changes, then run tools/make-pages-bundle.py 1 28. New characters with no sheet (Jestoni, Dan, the Agta, Papa, Mama, the twins) use a written draft look inside tools/make-pages-bundle.py (NEWCAST) until their sheets exist.
 
 ## Generated in Canva on 2026-11-17 (small preview copies here, full size in Canva)
-Draft character sheets, looks by Claude except Jared (the creator's description). Not approved yet.
+Draft character sheets, looks by Claude except Jestoni (the creator's description). Not approved yet.
 
 | File | What | Canva media id |
 |---|---|---|
-| characters/08-jared-callao-sheet-v1-preview.png | Jared Callao sheet, draft | MAHbImL5BfU |
+| characters/08-jestoni-ching-sheet-v1-preview.png | Jestoni Ching sheet, draft | MAHbImL5BfU |
 | characters/09-dan-macabebe-sheet-v1-preview.png | Dan Macabebe sheet, draft | MAHbIjFj3G8 |
 | characters/10-the-agta-sheet-v1-preview.png | The Agta sheet, draft | MAHbIomiYZI |
 | characters/11-papa-sheet-v1-preview.png | Papa sheet, draft | MAHbImGqmuo |
@@ -115,6 +115,8 @@ Chapter 1 pages 11 to 28, version 1, black and white, with lettering in the art:
 | 27 | pages/ch1-page-27-v1-bw.png | MAHbItWzfoM |
 | 28 | pages/ch1-page-28-v1-bw.png | MAHbIvITM2Y |
 
+Name change, 2026-12-27: the bullied student is now Jestoni Ching (was Jared Callao). ch1-page-11-v1-bw.png still has the old name drawn in its caption. It is only a small preview, and the scene is now page 15 of the storyboard. Use the new name when that page is generated.
+
 Reference uploads in Canva: Jeff sheet MAHbIq_IHbQ, page 11 combined MAHbIrPGAj0, school MAHbItXihOY, home plus Jeff MAHbIjudlTg. Page 12 needed gentler wording to pass Canva's content filter.
 
 ## Image resolution, important
@@ -123,8 +125,8 @@ So any page Claude generates lands here as a blurry 133x200 preview. To get the 
 Full size right now: the cover and pages 1 to 5. Previews only: pages 6 to 10, pages 11 to 28, and the six new character sheets.
 
 ## Cover 3, the full cast
-art/08-chapter-1-cover-3-full-cast.png, approved by the creator 2026-11-19, added as the THIRD cover on 2026-11-20, 1024x1536, full size (not a preview). All 14 characters: Jeff, Hal, Mel, Nikki, Jared, the Agta, Dan, Papa, Mama, Gail, Janelle, Sir Archie, Totet, Tandang Procopio. Prompt: art/prompts/07-chapter-1-cover-1-full-cast.md. It does not replace anything. The reader now shows three covers in order: cover 1 art/06-chapter-1-cover-1-warriors.png, cover 2 art/07-chapter-1-cover-2-classroom-fisheye.png, cover 3 this one.
-Known mismatches against the character sheets, not fixed: Tandang Procopio's tattoos are on his LEFT arm here, his sheet says right arm only. Jared's nose ring is not visible.
+art/08-chapter-1-cover-3-full-cast.png, approved by the creator 2026-11-19, added as the THIRD cover on 2026-11-20, 1024x1536, full size (not a preview). All 14 characters: Jeff, Hal, Mel, Nikki, Jestoni, the Agta, Dan, Papa, Mama, Gail, Janelle, Sir Archie, Totet, Tandang Procopio. Prompt: art/prompts/07-chapter-1-cover-1-full-cast.md. It does not replace anything. The reader now shows three covers in order: cover 1 art/06-chapter-1-cover-1-warriors.png, cover 2 art/07-chapter-1-cover-2-classroom-fisheye.png, cover 3 this one.
+Known mismatches against the character sheets, not fixed: Tandang Procopio's tattoos are on his LEFT arm here, his sheet says right arm only. Jestoni's nose ring is not visible.
 
 ## Page 1, current
 art/pages/ch1-page-01-v6-bw.png, approved by the creator 2026-11-23, 1024x1536, full size. Prompt: art/prompts/08-chapter-1-page-01-v6.md. Replaces ch1-page-01-v5-filipino-sfx.png, which is kept.

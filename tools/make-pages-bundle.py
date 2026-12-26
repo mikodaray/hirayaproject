@@ -48,12 +48,12 @@ HOME = 'art/places/jeff-family-home-color-v1.png'
 SCHOOL_PAGES |= {15, 16, 17}
 HOME_PAGES = set(range(20, 27))
 # Who is on each page. Sheet characters get their sheet. New characters have NO sheet yet, so they get a written look (NEWCAST).
-PAGE_CAST = {11: ['jeff','hal','mel','jared','dan'], 12: ['jared','dan'], 13: ['jared','dan'], 14: ['jared'], 15: ['jared','agta'],
+PAGE_CAST = {11: ['jeff','hal','mel','jestoni','dan'], 12: ['jestoni','dan'], 13: ['jestoni','dan'], 14: ['jestoni'], 15: ['jestoni','agta'],
              16: ['jeff','twins'], 17: ['jeff','twins'], 18: ['jeff','mama','twins'], 19: ['jeff','mama','twins'], 20: ['jeff','papa'],
-             21: ['jeff','papa'], 22: ['jeff','papa'], 23: ['jared'], 24: ['jared'], 25: ['jared','agta'], 26: ['jared'], 27: ['jared','agta'], 28: ['jared']}
+             21: ['jeff','papa'], 22: ['jeff','papa'], 23: ['jestoni'], 24: ['jestoni'], 25: ['jestoni','agta'], 26: ['jestoni'], 27: ['jestoni','agta'], 28: ['jestoni']}
 NEWCAST = {
- 'jared': "JARED CALLAO: male student, tall and slender, long straight black emo hair that falls over one eye, a small nose ring, tattoos down his whole RIGHT arm only, a spiked belt and stacks of bracelets on both wrists. He wears the boys school uniform (short sleeved buttoned shirt, khaki pants) in a punk way, untucked. Quiet, guarded face. Never wears glasses.",
- 'dan': "DAN MACABEBE: male student, very big, tall and heavy, much bigger and wider than Jared, short cropped hair, thick neck, a mean grin. He wears the boys school uniform (short sleeved buttoned shirt, khaki pants). Never wears glasses.",
+ 'jestoni': "JESTONI CHING: male student, tall and slender, long straight black emo hair that falls over one eye, a small nose ring, tattoos down his whole RIGHT arm only, a spiked belt and stacks of bracelets on both wrists. He wears the boys school uniform (short sleeved buttoned shirt, khaki pants) in a punk way, untucked. Quiet, guarded face. Never wears glasses.",
+ 'dan': "DAN MACABEBE: male student, very big, tall and heavy, much bigger and wider than Jestoni, short cropped hair, thick neck, a mean grin. He wears the boys school uniform (short sleeved buttoned shirt, khaki pants). Never wears glasses.",
  'agta': "THE AGTA: a spirit, not a person. A long, thin, shadowy black figure with long limbs, a crooked grin full of teeth, and two glowing eyes. The page is black and white, so draw the eyes as two bright white glowing shapes with a dark halo, the brightest thing in the panel. Keep the body a dark shape with soft smoky edges.",
  'twins': "GAIL AND JANELLE: Jeff's twin sisters, five years old, small children with round faces, the same face and dark hair. Gail wears two pigtails and a plain house dress. Janelle wears one side ponytail and a striped house dress. Keep the hair and the dress of each twin the same in every panel.",
  'mama': "MAMA: Jeff's mother, a woman in her forties, average build, dark hair tied back in a low bun, warm sharp eyes, a house dress with an apron, and a ladle in her hand in the kitchen.",
@@ -72,23 +72,23 @@ SETTING = {
  20: "the kitchen back door, then the carport of Jeff's family home at night, with the jeepney from the attached home reference",
  21: "the carport of Jeff's family home at night, lit by one hanging work lamp, with the jeepney from the attached home reference",
  22: "the carport of Jeff's family home at night, with the jeepney from the attached home reference",
- 23: "a small, narrow, worn house at night, and Jared's small upstairs bedroom",
- 24: "Jared's small bedroom at night, lit by one desk lamp",
- 25: "outside Jared's narrow house at night, with a huge old tree beside it",
- 26: "Jared's small bedroom at night",
- 27: "Jared's bedroom at night, in the dark, with moonlight from the window. Use a lot of solid black",
- 28: "Jared's bedroom at night, in moonlight, then pure black",
+ 23: "a small, narrow, worn house at night, and Jestoni's small upstairs bedroom",
+ 24: "Jestoni's small bedroom at night, lit by one desk lamp",
+ 25: "outside Jestoni's narrow house at night, with a huge old tree beside it",
+ 26: "Jestoni's small bedroom at night",
+ 27: "Jestoni's bedroom at night, in the dark, with moonlight from the window. Use a lot of solid black",
+ 28: "Jestoni's bedroom at night, in moonlight, then pure black",
 }
 HOME_NOTE = ("HOME REFERENCE: the attached home image is in color. Draw the house, the carport and the jeepney with the same shapes and materials in black and white with screentone. "
              "Do not copy the flag, the signs or any words from it unless a panel lists them. ")
 NOSHEET = ("NEW CHARACTERS WITHOUT A SHEET. These characters have no reference image yet, so draw them from this written look and keep each one identical in every panel:\n")
 
 EXPR.update({
- 15: "Jeff: relaxed, a small goodbye smile. Mel: gentle and calm. Hal: bright and boasting about his robot. Panels 3 and 4, Jared: closed off, eyes down, tired. Panel 5, Dan: a wide mean grin, looking down; Jared: wary, looking up with one eye through his hair.",
- 16: "Dan: sneering, enjoying it, teeth showing. Jared: cold, flat, jaw set, holding everything in, a flash of pain when he hits the ground. Passing students: awkward, eyes turned away.",
- 17: "Dan: laughing with his head back. Jared: blank and still in panel 2, then in panel 4 hurt and shaking, eyes wet but not crying, mouth pressed shut.",
- 18: "Jared: numb in panel 2, then heavy and dreading in panel 3, then in panel 5 his whole face breaks into rage, mouth wide open in a shout, eyes shut tight.",
- 19: "Jared: empty and let down, staring at his hand. The Agta: delighted and hungry, a crooked grin, eyes wide.",
+ 15: "Jeff: relaxed, a small goodbye smile. Mel: gentle and calm. Hal: bright and boasting about his robot. Panels 3 and 4, Jestoni: closed off, eyes down, tired. Panel 5, Dan: a wide mean grin, looking down; Jestoni: wary, looking up with one eye through his hair.",
+ 16: "Dan: sneering, enjoying it, teeth showing. Jestoni: cold, flat, jaw set, holding everything in, a flash of pain when he hits the ground. Passing students: awkward, eyes turned away.",
+ 17: "Dan: laughing with his head back. Jestoni: blank and still in panel 2, then in panel 4 hurt and shaking, eyes wet but not crying, mouth pressed shut.",
+ 18: "Jestoni: numb in panel 2, then heavy and dreading in panel 3, then in panel 5 his whole face breaks into rage, mouth wide open in a shout, eyes shut tight.",
+ 19: "Jestoni: empty and let down, staring at his hand. The Agta: delighted and hungry, a crooked grin, eyes wide.",
  20: "Jeff: tired but soft when he walks in, then a flat annoyed stare with red ears in panel 5. Gail and Janelle: huge open mouthed joy, then stubborn and smug.",
  21: "Jeff: deadpan in panel 1, confused in panel 3, and in panel 5 trying to frown while a small smile wins. Janelle: proud of her drawing. Gail: sneaky and focused.",
  22: "Mama: brisk and warm, then narrow suspicious eyes in panel 5. Jeff: chewing, dry and teasing. The twins: busy eating, cheeks full.",
@@ -96,46 +96,46 @@ EXPR.update({
  24: "Papa: tired eyes with a faint smile, calm. Jeff: alert and glad to be asked. Panel 4, both: the same thinking frown. Panel 5, Papa: dry and stubborn; Jeff: flat disbelief.",
  25: "Papa: focused, then one eyebrow up and teasing in panel 3, a sly half smile in panel 5. Jeff: shy and modest in panel 2, then eyes sparkling in panel 4.",
  26: "Jeff: eager, hopeful. Papa: chuckling, then fond and proud. Panel 4, both: the same wide grin lit by the headlights.",
- 27: "Jared: trying to focus in panel 2, then in panel 4 eyes squeezed shut and teeth clenched, then in panel 5 a face of helpless anger.",
- 28: "Jared: ashamed and bitter, eyes down, then jaw tight, then in panel 4 shaking with hate and close to tears.",
- 29: "The Agta: curious, head tilted, then a wide hungry grin, eyes glowing. Jared, tiny in the window: slumped and small.",
- 30: "Jared: worn out and flat, then younger and softer without his spikes, then in panel 4 quiet and sad, eyes on the floor.",
- 31: "Jared: tired, blank, noticing nothing. The Agta: gleeful, mouth wide, arms open as it dives.",
- 32: "Jared: heavy eyed, confused by how tired he is, then peaceful and asleep.",
+ 27: "Jestoni: trying to focus in panel 2, then in panel 4 eyes squeezed shut and teeth clenched, then in panel 5 a face of helpless anger.",
+ 28: "Jestoni: ashamed and bitter, eyes down, then jaw tight, then in panel 4 shaking with hate and close to tears.",
+ 29: "The Agta: curious, head tilted, then a wide hungry grin, eyes glowing. Jestoni, tiny in the window: slumped and small.",
+ 30: "Jestoni: worn out and flat, then younger and softer without his spikes, then in panel 4 quiet and sad, eyes on the floor.",
+ 31: "Jestoni: tired, blank, noticing nothing. The Agta: gleeful, mouth wide, arms open as it dives.",
+ 32: "Jestoni: heavy eyed, confused by how tired he is, then peaceful and asleep.",
 })
 PAGE_NOTES.update({
- 16: "PAGE 12 NOTES. Show shoving and cruelty but nothing graphic, no blood. Jared only gets a slight scrape. ",
- 17: "PAGE 13 NOTES. No blood. Jared has one small scrape on his cheek and one small bruise on his forearm, and he keeps them on later pages. ",
- 18: "PAGE 14 NOTES. Jared keeps the small scrape on his cheek and the small bruise on his forearm. Panel 4 is a memory: show NO violence and no faces, only the bottles, the man's shadow on the wall and the woman's hands. ",
- 19: "PAGE 15 NOTES. Jared keeps the small scrape on his cheek. ",
+ 16: "PAGE 12 NOTES. Show shoving and cruelty but nothing graphic, no blood. Jestoni only gets a slight scrape. ",
+ 17: "PAGE 13 NOTES. No blood. Jestoni has one small scrape on his cheek and one small bruise on his forearm, and he keeps them on later pages. ",
+ 18: "PAGE 14 NOTES. Jestoni keeps the small scrape on his cheek and the small bruise on his forearm. Panel 4 is a memory: show NO violence and no faces, only the bottles, the man's shadow on the wall and the woman's hands. ",
+ 19: "PAGE 15 NOTES. Jestoni keeps the small scrape on his cheek. ",
  20: "PAGE 16 NOTES. The only sign that may be read is PILIPINAS above the jeepney windshield in panel 1. ",
- 27: "PAGE 23 NOTES. Jared keeps the small scrape on his cheek. Show NO violence. The parents are never seen, only heard. ",
- 28: "PAGE 24 NOTES. Jared keeps the small scrape on his cheek. ",
- 30: "PAGE 26 NOTES. In panels 3 and 4 Jared has taken off his spiked belt and bracelets. He keeps his nose ring and his arm tattoos. ",
- 31: "PAGE 27 NOTES. Jared has no spiked belt and no bracelets. The window glass does not break. ",
- 32: "PAGE 28 NOTES. Jared has no spiked belt and no bracelets. Panel 5 is solid black with one tiny point of light in the center. ",
+ 27: "PAGE 23 NOTES. Jestoni keeps the small scrape on his cheek. Show NO violence. The parents are never seen, only heard. ",
+ 28: "PAGE 24 NOTES. Jestoni keeps the small scrape on his cheek. ",
+ 30: "PAGE 26 NOTES. In panels 3 and 4 Jestoni has taken off his spiked belt and bracelets. He keeps his nose ring and his arm tattoos. ",
+ 31: "PAGE 27 NOTES. Jestoni has no spiked belt and no bracelets. The window glass does not break. ",
+ 32: "PAGE 28 NOTES. Jestoni has no spiked belt and no bracelets. Panel 5 is solid black with one tiny point of light in the center. ",
 })
 # ---- Pages 29 to 50: draft by Claude (2026-11-17) ----
 SCHOOL_PAGES |= {38, 41, 42, 43, 44, 45, 46, 47, 48, 49, 54}
 HOME_PAGES |= {37}
-PAGE_CAST.update({33: ['jared'], 34: ['jared','agta'], 35: ['jared','agta'], 36: ['jared'], 37: ['jeff','papa','twins'], 38: ['jeff','hal','mel','nikki','jared'],
- 39: ['jeff','nikki','archie','jared'], 40: ['hal','archie','jared'], 41: ['jared','dan'], 42: ['jared','dan','agta'], 43: ['jeff','hal','mel','jared','dan','agta'],
- 44: ['jeff','hal','mel','nikki','jared','dan','agta'], 45: ['jeff','nikki','jared','dan','agta'], 46: ['jeff','agta'], 47: ['jeff','hal','mel','jared','agta'],
- 48: ['jeff','hal','mel','nikki','jared','agta'], 49: ['jeff','hal','mel','nikki','jared','agta'], 50: ['jeff','hal','mel','nikki'], 51: ['jeff','hal','mel','nikki'],
- 52: ['jeff','hal','mel','nikki'], 53: ['jeff','hal','mel','nikki'], 54: ['jeff','archie','papa','jared','agta']})
+PAGE_CAST.update({33: ['jestoni'], 34: ['jestoni','agta'], 35: ['jestoni','agta'], 36: ['jestoni'], 37: ['jeff','papa','twins'], 38: ['jeff','hal','mel','nikki','jestoni'],
+ 39: ['jeff','nikki','archie','jestoni'], 40: ['hal','archie','jestoni'], 41: ['jestoni','dan'], 42: ['jestoni','dan','agta'], 43: ['jeff','hal','mel','jestoni','dan','agta'],
+ 44: ['jeff','hal','mel','nikki','jestoni','dan','agta'], 45: ['jeff','nikki','jestoni','dan','agta'], 46: ['jeff','agta'], 47: ['jeff','hal','mel','jestoni','agta'],
+ 48: ['jeff','hal','mel','nikki','jestoni','agta'], 49: ['jeff','hal','mel','nikki','jestoni','agta'], 50: ['jeff','hal','mel','nikki'], 51: ['jeff','hal','mel','nikki'],
+ 52: ['jeff','hal','mel','nikki'], 53: ['jeff','hal','mel','nikki'], 54: ['jeff','archie','papa','jestoni','agta']})
 _path = "the path along the outside wall of Durian City High School, after class, bright afternoon sun"
-SETTING.update({33: "a nightmare version of Jared's kitchen, gray, stretched and too big, with heavy black shadows",
+SETTING.update({33: "a nightmare version of Jestoni's kitchen, gray, stretched and too big, with heavy black shadows",
  34: "the same nightmare kitchen, with a black crack in the floor", 35: "the nightmare, almost all solid black",
- 36: "Jared's bedroom in the morning light, then the small kitchen downstairs", 37: "Jeff's family home in the morning, the carport and the front gate, like the attached home reference",
+ 36: "Jestoni's bedroom in the morning light, then the small kitchen downstairs", 37: "Jeff's family home in the morning, the carport and the front gate, like the attached home reference",
  38: "the road to school and the front gate of Durian City High School in the morning", 39: "the homeroom classroom of Durian City High School, with ceiling fans, a blackboard and open windows",
  40: "the homeroom classroom of Durian City High School", 41: _path, 42: _path, 43: _path, 44: _path, 45: _path, 46: _path, 47: _path,
  48: _path + ", with a pool of black shadow spreading over the ground", 49: _path + ", with a pool of black shadow on the ground",
  50: "an endless black void with giant roots, firefly lanterns and one huge eye drifting past", 51: "the black void, then a ceiling of giant leaves, lit by one soft light",
  52: "a forest floor of thick glowing moss and giant roots in the spirit world", 53: "the spirit world: a balete tree as big as a mountain under a sky with two low suns and stars",
  54: "three places: the empty path by the school wall, the carport of Jeff's family home, and a giant root in the spirit world"})
-PAGE_NOTES.update({33: "PAGE 29 NOTES. In panels 2 to 4 Jared is a seven year old boy in pajamas, with the same long black hair but no nose ring, no tattoos and no spikes. The father is ONLY a shadow on the wall. Show no violence. ",
- 34: "PAGE 30 NOTES. Jared is the seven year old boy from the dream, with no nose ring, no tattoos and no spikes. ",
- 36: "PAGE 32 NOTES. Jared's mother is seen only from behind. The father is never seen. ",
+PAGE_NOTES.update({33: "PAGE 29 NOTES. In panels 2 to 4 Jestoni is a seven year old boy in pajamas, with the same long black hair but no nose ring, no tattoos and no spikes. The father is ONLY a shadow on the wall. Show no violence. ",
+ 34: "PAGE 30 NOTES. Jestoni is the seven year old boy from the dream, with no nose ring, no tattoos and no spikes. ",
+ 36: "PAGE 32 NOTES. Jestoni's mother is seen only from behind. The father is never seen. ",
  42: "PAGE 38 NOTES. No blood and no injury. Dan is scared, not hurt. ", 43: "PAGE 39 NOTES. No blood and no injury. ",
  50: "PAGE 46 NOTES. Hal's scream is one long speech bubble. ", 54: "PAGE 50 NOTES. The uniform rule does not apply to Sir Archie or Papa. "})
 PAGE10 = """## Page 10 (6 panels): The lesson

@@ -65,7 +65,7 @@ SFX: "KRAK"
 **3. SMALL.** Papa's eyes, wide. The tired jeepney driver is gone. This is the face of a Babaylan.
 PAPA: "Jeff."
 
-**4. MEDIUM.** In the other world, far above the four friends, the Agta crouches on a root with Jared limp under its arm, grinning down.
+**4. MEDIUM.** In the other world, far above the four friends, the Agta crouches on a root with Jestoni limp under its arm, grinning down.
 AGTA: "Welcome home, sun child."
 
 **5. MEDIUM.** Jeff looks up at it and tightens his grip on nothing. His stick is gone. The necklace glows once.
