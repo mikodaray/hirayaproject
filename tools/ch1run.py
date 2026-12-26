@@ -14,7 +14,7 @@ LOCK = {
  'archie': "SIR ARCHIE: young male teacher. Messy short pure white hair, thin dark rectangle glasses, tall, muscular, cream buttoned shirt under a long cardigan, ID lanyard. ALWAYS wears his rectangle glasses.",
 }
 STYLE = ("A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. "
-         "A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.")
+         "A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.")
 def ref_note(keys, place):
     names = ([place[0]] if place else []) + [LABEL[k] for k in keys]
     if not names: return 'There is no reference image for this page. Draw everything from the text.'
