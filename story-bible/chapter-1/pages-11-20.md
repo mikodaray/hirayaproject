@@ -10,19 +10,19 @@ Panels inside a page read left to right. Dialogue is spoken in Bisaya, shown in 
 Layout: medium panel, wide panel, two small panels, a large panel at the bottom.
 
 **1. MEDIUM.** Sir Archie taps the word on the board. For once the class is quiet.
-SIR ARCHIE: "Before the islands were islands, there was only sea and sky."
+SIR ARCHIE: "Before the islands were islands, there was only ocean and sky."
 
-**2. WIDE.** Myth panel, drawn like an old inked manuscript. Nothing but a flat endless sea under an endless sky. Two presences fill them: Maguayan below in the water, Captan above in the clouds.
-CAPTION: "Maguayan, the sea. Captan, the sky."
+**2. WIDE.** Myth panel, drawn like an old inked manuscript. Nothing but a flat endless ocean under an endless sky. Two presences fill them: Maguayan below in the water, Captan above in the clouds.
+CAPTION: "Maguayan, the ocean. Captan, the sky."
 
-**3. SMALL.** Myth panel. The sea and the sky meet at the horizon. Where they touch, two shapes form: Lidagat, a woman of water, and Lihangin, a man of wind.
-CAPTION: "Their children. Lidagat the sea, Lihangin the wind."
+**3. SMALL.** Myth panel. The ocean and the sky meet at the horizon. Where they touch, two shapes form: Lidagat, a woman of water, and Lihangin, a man of wind.
+CAPTION: "His daughter, Lidagat the sea. Her son, Lihangin the wind."
 
 **4. SMALL.** Back in the classroom. Hal with his chin on the desk, actually listening for once.
-HAL (whispering): "Wait. The sky and the sea had kids?"
+HAL (whispering): "Wait. The sky and the ocean had kids?"
 MEL (whispering): "Everything has kids in these stories."
 
-**5. LARGE.** Myth panel. Four young gods standing in the open space between sea and sky, hair streaming in the wind. Licalibutan at the front, broad and stone skinned. Liadlao glowing warm gold. Libulan pale and silver. Lisuga the smallest, scattered with points of light.
+**5. LARGE.** Myth panel. Four young gods standing in the open space between ocean and sky, hair streaming in the wind. Licalibutan at the front, broad and stone skinned. Liadlao glowing warm gold. Libulan pale and silver. Lisuga the smallest, scattered with points of light.
 CAPTION: "And their children were four."
 SFX: "HIHIP"
 Art note: every myth panel on pages 11 to 14 is drawn in a different style from the present day, heavy black ink and rough woodcut texture, like an old Filipino manuscript.
@@ -33,7 +33,7 @@ Art note: every myth panel on pages 11 to 14 is drawn in a different style from 
 Layout: wide panel, two small panels, a medium panel, a large panel at the bottom.
 
 **1. WIDE.** Myth panel. The four of them in the empty between place. Licalibutan stares up at the gate of the sky, far above.
-LICALIBUTAN: "We live in the space between our grandfathers. Not sea. Not sky. Nothing of our own."
+LICALIBUTAN: "We live in the space between our grandparents. Not ocean. Not sky. Nothing of our own."
 
 **2. SMALL.** Myth panel. Liadlao, warm and uneasy.
 LIADLAO: "It has always been enough."
@@ -54,8 +54,8 @@ SFX: "UGONG"
 ## Page 13 (full page SPLASH): The lightning
 Layout: one full page image.
 
-**1. LARGE.** Splash page, myth panel. The three brothers hammer at the gate of the sky. Above them Captan rises enormous, his face lost in shadow, one open hand coming down with lightning forking out of it. The light is pure white, everything else is black. Far below, Lisuga is a tiny silver speck, still reaching up.
-CAPTION: "Captan did not want to destroy them. He wanted the sky to hold."
+**1. LARGE.** Splash page, myth panel. The three brothers hammer at the gate of the sky. Above them Captan rises enormous, her face lost in shadow, one open hand coming down with lightning forking out of it. The light is pure white, everything else is black. Far below, Lisuga is a tiny silver speck, still reaching up.
+CAPTION: "Captan did not want to destroy them. She wanted the sky to hold."
 SFX: "KIDLAT"
 Art note: the grand event of the lesson. Heaviest blacks in the chapter so far. No dialogue, only the caption and the sound.
 
@@ -73,12 +73,12 @@ CAPTION: "Liadlao became the sun."
 **3. SMALL.** Myth panel. Lisuga's silver body bursting apart into countless small lights.
 CAPTION: "Lisuga, who never wanted the war, became the stars."
 
-**4. WIDE.** Myth panel. Licalibutan's broken rock body falls into the sea and shatters. The pieces settle and spread, and they are islands.
+**4. WIDE.** Myth panel. Licalibutan's broken rock body falls into the ocean and shatters. The pieces settle and spread, and they are islands.
 CAPTION: "And Licalibutan became the ground we are standing on."
 SFX: "LAGABOG"
 
 **5. SMALL.** Myth panel. Maguayan's hand presses one seed into the broken rock. A bamboo shoot rises out of it.
-CAPTION: "Then the sea planted a wish in the wreckage."
+CAPTION: "Then the ocean planted a wish in the wreckage."
 
 **6. LARGE.** Back in the classroom. Late morning sun comes through the window and lays a bar of gold across Jeff's desk and his hands. Sir Archie is watching him. Jeff is staring at the light, not at the board.
 SIR ARCHIE: "The Sangkapuluan. Our islands. A broken brother, and a wish planted in him."

@@ -12,6 +12,8 @@ The Bisaya story we use is the one that already names the family: Kaptan, Maguay
 
 ## Captan (sky, lightning, judgment)
 ### Other names for Captan (the sky or supreme god)
+Folklore often treats these as male. In Hiraya, Captan is a goddess.
+
 | Name | Group | Folklore |
 |------|-------|----------|
 | Kaptan | Bisaya | Supreme sky god |
@@ -44,8 +46,10 @@ The Bisaya story we use is the one that already names the family: Kaptan, Maguay
 | Labaw Donggon, Humadapnon, Dumalapdap | Karay-a (Hinilawod) | Heroes, children of a sky goddess line | Demigod |
 | Lumawig | Bontok, Igorot | Son of Kabunian, epic hero and culture hero | Demigod |
 
-## Maguayan (the deep sea, renewal, seeds)
+## Maguayan (the deep ocean, renewal, seeds)
 ### Other names for Maguayan
+Folklore wording is kept as the source gives it. In Hiraya, Maguayan is the male god of the ocean.
+
 | Name | Group | Folklore |
 |------|-------|----------|
 | Maguayan, Magyawan, Maguyaen | Bisaya, Ilonggo | Sea god (and in one version, goddess of sea winds, married to Kaptan) |
@@ -73,7 +77,7 @@ The Bisaya story we use is the one that already names the family: Kaptan, Maguay
 ## Lidagat (shore, tides, rivers, the pull of the moon)
 | Name | Group | Folklore | Role |
 |------|-------|----------|------|
-| Lidagat | Bisaya | The sea, married to Lihangin | The god himself |
+| Lidagat | Bisaya | The sea, daughter of Maguayan, married to Lihangin | The goddess herself |
 | Fu El, Fu El Melel | T'boli | Spirit of water and spirit of the river | Divine child |
 | Yumud | Manobo | God of water | Divine child |
 | Sirinan | Isnag | Spirit of the river | Divine child |

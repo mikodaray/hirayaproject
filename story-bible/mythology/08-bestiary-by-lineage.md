@@ -14,7 +14,7 @@ Regions are the ones the source page gives. "Not stated" means the page does not
 ## The lineages at a glance
 | Line | Domain | Number of beings below |
 |------|--------|------------------------|
-| Maguayan | Deep sea, renewal, the first life | 13 |
+| Maguayan | Deep ocean, renewal, the first life | 13 |
 | Captan | Sky, lightning, judgment, messengers | 9 |
 | Lidagat | Shore, tides, rivers, the pull of the moon | 12 |
 | Lihangin | Wind, voice, unseen spirits | 7 |

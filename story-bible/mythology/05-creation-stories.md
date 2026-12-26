@@ -12,7 +12,7 @@ Warning about the source: two of these stories (1 and 8) end by explaining the s
 ## The stories
 
 ### 1. How the World Was Made (a general ancient Filipino account, no group named)
-Only sea and sky at first. Maguayan ruled the sea and Captan ruled the sky. Their children Lidagat (sea) and Lihangin (wind) had four children: Licalibutan, Liadlao, Libulan, and Lisuga. Proud Licalibutan led his brothers to attack Captan's sky. Captan struck them with lightning. Libulan became the moon, Liadlao the sun, Lisuga's silver body scattered into the stars, and Licalibutan's rocky body broke apart to become land. Maguayan planted a seed on that land, and from a bamboo tree came the first people, Sicalac and Sicabay.
+Only ocean and sky at first. Maguayan ruled the ocean and Captan ruled the sky. Lidagat (sea), daughter of Maguayan, and Lihangin (wind), son of Captan, had four children: Licalibutan, Liadlao, Libulan, and Lisuga. Proud Licalibutan led his brothers to attack Captan's sky. Captan struck them with lightning. Libulan became the moon, Liadlao the sun, Lisuga's silver body scattered into the stars, and Licalibutan's rocky body broke apart to become land. Maguayan planted a seed on that land, and from a bamboo tree came the first people, Sicalac and Sicabay.
 
 ### 2. The Creation (Igorot)
 The Great Spirit Lumawig cut reeds and made pairs of people. Each pair spoke a different language. He then gave each place its own skill, and moved a skill to another place when people failed to use it.

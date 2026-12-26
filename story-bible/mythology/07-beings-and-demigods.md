@@ -30,7 +30,7 @@ Folklore names are from Philippine tradition, as far as I know. Each one must be
 
 | Domain (patron line) | Children who became beings (DRAFT) | Folklore that could fit (TO CHECK) |
 |----------------------|-----------------------------------|------------------------------------|
-| Sea (Maguayan and Lidagat) | Sea and river beings, the deep ones, mermaid like beings | Sirena, siyokoy, sea serpents |
+| Ocean and sea (Maguayan and Lidagat) | Sea and river beings, the deep ones, mermaid like beings | Sirena, siyokoy, sea serpents |
 | Sky and storm (Captan) | Storm birds and sky guardians | Sarimanok, thunder birds |
 | Wind (Lihangin) | Wind spirits that carry words and rumors | Wind and voice spirits |
 | Land (Licalibutan) | Giants, mound dwellers, mountain and forest beings | Kapre, nuno sa punso, tikbalang |
