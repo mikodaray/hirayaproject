@@ -1,0 +1,29 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, HAL BAUTISTA, MEL, NIKKI. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: ONE single full page image. No panels, only the even white margin around it.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, HAL BAUTISTA, MEL, NIKKI.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+HAL BAUTISTA: 18 year old male student. Neat combed chestnut brown hair, big round thin black framed glasses, big expressive eyes, freckles. The SHORTEST, his head reaches Jeff's chest, but with a normal 18 year old body, never a child or chibi. His backpack is huge, bigger than his torso, always the same size.
+MEL: 18 year old male student. Long wavy golden blonde hair, very big, tall and heavy, gentle face, the TALLEST of the four. Carries a wooden violin and bow. Never wears glasses.
+NIKKI: 18 year old female student. Long wavy chestnut brown hair with a side part and a white hair clip, a fuller figure drawn naturally and modestly, white blouse and white skirt. Never wears glasses.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: a spirit world with a balete tree as big as a mountain.
+
+PANEL 1, the full page. The colossal balete tree fills the page, its hanging roots like towers. The sky glows orange low on the horizon with exactly TWO suns side by side, and deep blue with bright stars above. Rivers of golden fireflies flow between the roots. At the very bottom, tiny, the four friends stand in a row seen from behind, from left to right: MEL with his violin case, HAL with his huge backpack, JEFF, NIKKI. Hidden in the distance: ON THE LEFT, high on a branch, a giant dark hairy kapre with one glowing cigar tip. ON THE RIGHT, on a far ridge, the thin silhouette of a tikbalang, a tall man shape with a horse head. In the grass near the bottom, a few tiny round duwende lights. Lettering: a caption box at the top left reads "The elders had a name for the place behind the trees. The friends would learn it soon." A small bubble near Jeff reads "It's real. All of it is real."
+
+PAGE NOTES: The grand picture of the chapter: huge scale, rich color, gold, orange, deep blue and glowing green. Exactly four people, one kapre and one tikbalang.
+
+FACES, animated and clear: The friends are seen from behind, small and still, full of wonder.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

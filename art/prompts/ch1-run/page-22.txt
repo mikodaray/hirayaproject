@@ -1,0 +1,36 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, MAMA, GAIL AND JANELLE. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: five panels: a wide panel across the top, then two small panels side by side, then two medium panels side by side at the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, MAMA, GAIL AND JANELLE.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+MAMA: Jeff's mother, mid forties, soft but strong build, dark brown hair in a low bun with a claw clip, sharp warm eyes. A faded yellow floral house dress with a plain light apron. Never wears glasses.
+GAIL AND JANELLE: Jeff's identical twin sisters, five years old, small children with round cheeks and dark brown hair. GAIL has two high pigtails with red ties and a plain RED dress. JANELLE has one side ponytail with a yellow tie and a YELLOW AND WHITE STRIPED dress.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the family kitchen in the evening: a wooden table with four chairs, a pot of steaming rice and a big bowl of chicken tinola soup, a stove, warm yellow light.
+
+PANEL 1, wide, across the top. MAMA ON THE LEFT stands at the stove, half turned to the viewer, a metal ladle in one hand, her other hand on her hip. The set table with steaming food is ON THE RIGHT, nobody sits there yet. Lettering: a caption box reads "Mama. Runs the house like a general, with soup."
+
+PANEL 2, small, left. Front view of the table: GAIL ON THE LEFT, JEFF IN THE CENTER, JANELLE ON THE RIGHT, all sitting and eating with spoons. Sound effect: "NOM NOM".
+
+PANEL 3, small, right. Mama alone, waist up, sets a bowl on the table with both hands and leans in to study someone off panel. Lettering: Mama says "So? How was school?"
+
+PANEL 4, medium, bottom left. JEFF ON THE LEFT sits with full cheeks, spoon in one hand. MAMA ON THE RIGHT stands beside the table with one eyebrow up. Lettering, top to bottom: Jeff says "Good. Nobody died." Mama says "That's your standard now?" Jeff says "It's a high standard, Ma."
+
+PANEL 5, medium, bottom right. MAMA ON THE LEFT holds the ladle upright in one hand, eyes narrowed. JEFF ON THE RIGHT, seated, shrugs with one open hand. Lettering: high on the left Mama says "And Hal? Is he still eating enough? That poor little boy." Lower on the right Jeff says "Ma, he's not little. He's compact."
+
+PAGE NOTES: Jeff is home from school, still in his blue school shirt and khaki pants, without his bag, wearing his stone pendant. Nobody on this page wears glasses.
+
+FACES, animated and clear: Mama is commanding, then curious, then suspicious but caring. Jeff is hungry and dry. The twins eat happily.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

@@ -1,0 +1,38 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, SIR ARCHIE, PAPA, JESTONI CHING, THE AGTA. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin on ALL four sides of the page, also below the last panel.
+
+PAGE LAYOUT: five panels: a wide panel across the top, then two small panels side by side, then two medium panels side by side at the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, SIR ARCHIE, PAPA, JESTONI CHING, THE AGTA.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+SIR ARCHIE: young male teacher. Messy short pure white hair, thin dark rectangle glasses, tall, muscular, cream buttoned shirt under a long cardigan, ID lanyard. ALWAYS wears his rectangle glasses.
+PAPA: Jeff's father, late forties, tall, lean and strong, sun browned skin, messy short black hair with gray at the temples, light stubble, tired kind eyes. Faded dark blue work polo, gray work pants, a grease stained white towel over his left shoulder, a small carved wooden sun charm on a brown cord. Never wears glasses.
+JESTONI CHING: 18 year old male student, tall and slender with narrow shoulders. Long straight jet black emo hair to his jaw, a heavy fringe over his RIGHT eye, pale tired face, a small silver ring in his left nostril. Modern black punk tattoos over his whole RIGHT arm only, his left arm is bare. School shirt untucked, a black spiked belt, stacks of black bracelets on both wrists. Never wears glasses.
+THE AGTA: a tree spirit, not human. Very tall and thin, one solid matte black shape like a living shadow with smoky edges and a faint root pattern, long arms, long pointed fingers, hair like thin dark hanging roots. The face has only two round glowing RED eyes and a very wide crooked grin of small white pointed teeth. No clothes, no nose.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: first the path by the school wall in the late afternoon, then the carport of Jeff's home, then the giant roots of the spirit world.
+
+PANEL 1, wide, across the top. The empty path by the school wall. SIR ARCHIE stands IN THE CENTER, a broken plain wooden stick in one hand, looking down at the bright ground, where he has no shadow. Lettering: Sir Archie says "So it has started."
+
+PANEL 2, small, left. Close up of the carved wooden sun charm on Papa's chest, a crack running down the middle. No face. Sound effect: "KRAK".
+
+PANEL 3, small, right. Close up of Papa's eyes and face, no hands, serious and powerful. Lettering: Papa says "Jeff."
+
+PANEL 4, medium, bottom left. Low angle in the spirit world. THE AGTA crouches high on a giant root and grins down, one long arm around JESTONI, who hangs limp, asleep, eyes closed. Lettering: the Agta says "Welcome home, sun child."
+
+PANEL 5, medium, bottom right. JEFF alone, waist up, looks up to the left, one empty fist closed at his side, the pendant glowing on his chest. Lettering: Jeff says "Give him back." A caption box in the bottom right corner reads "End of Chapter 1: Banaag."
+
+PAGE NOTES: Only Sir Archie wears glasses on this page. Agta bubbles are black with white letters and wobbly edges. Jestoni is asleep and not hurt.
+
+FACES, animated and clear: Sir Archie is grave. Papa's eyes are wide, then hard, not a tired driver anymore. The Agta is smug. Jestoni is unconscious. Jeff is fearless and burning with quiet anger.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.
