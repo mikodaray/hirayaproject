@@ -5,7 +5,7 @@ LABEL['kid'] = 'LITTLE JESTONI'
 LOCK['kid'] = "LITTLE JESTONI: Jestoni as a seven year old boy in the dream, small, short straight black hair with a fringe over his right eye, plain light blue pajamas, no tattoos, no piercing, no bracelets."
 PAGES[31] = dict(chars=['jestoni','agta'], layout="five panels: a wide panel across the top, then three small panels side by side, then a large panel filling the bottom half.",
  setting=JROOM + " The light is just switched off, only moonlight.",
- panels=["wide, across the top. JESTONI ON THE LEFT stands beside the wall with one finger on the light switch, the room around him falling into black. Sound effect: \"CLICK\".",
+ panels=["wide, across the top. ON THE LEFT a close up of a light switch on the wall and one single hand with one finger pressing it. Right behind the hand, JESTONI in profile facing LEFT, seen only from the chest up. Only this one arm of his is in the picture, his other arm is completely hidden behind his body. ON THE RIGHT the dark empty room falls into black. Sound effect: \"CLICK\".",
   "small, left. Moonlight through the window, the curtain waves. No people.",
   "small, center. The tree outside, one bent branch shaking, empty. No creature. No lettering.",
   "small, right. The Agta leaps from the tree toward the viewer, long arms spread wide, red eyes. Sound effect: \"SWOOSH\".",
