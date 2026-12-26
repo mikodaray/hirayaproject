@@ -8,17 +8,17 @@ import re, json
 LINES = ['Sicalac and Sicabay', 'Maguayan', 'Captan', 'Lidagat', 'Lihangin', 'Licalibutan', 'Liadlao', 'Libulan', 'Lisuga']
 
 GODS = [
- dict(name='Maguayan', lines=['Maguayan'], rank=1, domain='The sea, the deep, renewal, growth',
-  desc='God of the sea and one of the two first gods. He ruled the water when there was only sea beneath the sky. After the rebellion and the lightning, he planted a seed in the broken land, and from its bamboo came the first people. His answer to loss was hope, not revenge. That first hope is hiraya.',
-  agimat='Holds the strongest Agimat of the sea. Its hope is that what is broken can live again.', nature='Patient. Friendly, but the most powerful of all.'),
+ dict(name='Maguayan', lines=['Maguayan'], rank=1, domain='The ocean, the deep, renewal, growth',
+  desc='God of the ocean and one of the two first gods. He ruled the water when there was only ocean beneath the sky. After the rebellion and the lightning, he planted a seed in the broken land, and from its bamboo came the first people. His answer to loss was hope, not revenge. That first hope is hiraya.',
+  agimat='Holds the strongest Agimat of the ocean. Its hope is that what is broken can live again.', nature='Patient. Friendly, but the most powerful of all.'),
  dict(name='Captan', lines=['Captan'], rank=1, domain='The sky, lightning, judgment, order',
-  desc='God of the sky and one of the two first gods. When his grandchildren attacked the sky he struck them with lightning, and what was left became the sun, the moon, the stars, and the land. He is a guardian and a judge. He is not cruel, but he will defend the order of the sky at any cost.',
+  desc='Goddess of the sky and one of the two first gods. When her grandchildren attacked the sky she struck them with lightning, and what was left became the sun, the moon, the stars, and the land. She is a guardian and a judge. She is not cruel, but she will defend the order of the sky at any cost.',
   agimat='Holds the strongest Agimat of the sky. Its hope is a promise that the sky will be defended.', nature='A judge. Neither kind nor cruel, and dangerous in the wrong hands.'),
  dict(name='Lidagat', lines=['Lidagat'], rank=2, domain='Tides, shores, rivers, travel',
-  desc='The sea itself, child of Maguayan and Captan, married to Lihangin. Mother or father of the four who rebelled. The tides answer to Lidagat, and the tides are pulled by the moon, which ties Lidagat to Libulan.',
+  desc='The sea, daughter of Maguayan, married to Lihangin. Mother of the four who rebelled. The tides answer to Lidagat, and the tides are pulled by the moon, which ties Lidagat to Libulan.',
   agimat='Holds a rank 2 Agimat. Its hope is a way home for the lost.', nature='Friendly.'),
  dict(name='Lihangin', lines=['Lihangin'], rank=2, domain='The wind, voice, words that carry',
-  desc='The wind, child of Maguayan and Captan, married to Lidagat. The wind carries voices and spoken words, which is why reading the old script aloud matters. Unseen spirits of the air are among the wind\'s children.',
+  desc='The wind, son of Captan, married to Lidagat. The wind carries voices and spoken words, which is why reading the old script aloud matters. Unseen spirits of the air are among the wind\'s children.',
   agimat='Holds a rank 2 Agimat. Its hope is a word that is heard.', nature='Friendly.'),
  dict(name='Licalibutan', lines=['Licalibutan'], rank=3, domain='The land, stone, strength, pride',
   desc='The strongest and proudest of the four grandchildren. He persuaded his brothers to attack the sky. Captan\'s lightning broke his body apart, and the pieces became the land and the islands. The land remembers his pride, and the dark kin, the beings that prey on people, follow his line.',

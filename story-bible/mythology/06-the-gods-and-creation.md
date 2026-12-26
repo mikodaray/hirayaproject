@@ -5,9 +5,11 @@ The story "How the World Was Made" is the main creation story of this universe. 
 
 Our one change, also decided: we do not use the ending of the source story that explains the skin colors of peoples. It does not fit this story.
 
+DECIDED by the creator (2026-12-27): Maguayan is the ocean and male. Lidagat is the sea. Captan is the sky and female (male in the source).
+
 ## The main creation story (from the source, shortened)
-1. Long ago there was only the sea beneath the sky. Maguayan ruled the sea. Captan ruled the sky.
-2. Their children, Lidagat (the sea) and Lihangin (the wind), married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga.
+1. Long ago there was only the ocean beneath the sky. Maguayan ruled the ocean. Captan ruled the sky.
+2. Lidagat (the sea), daughter of Maguayan, and Lihangin (the wind), son of Captan, married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga.
 3. Licalibutan was the strongest and the proudest. He persuaded his brothers to attack Captan's sky.
 4. Captan struck them with lightning. Libulan became the moon. Liadlao became the sun. Licalibutan's rocky body broke apart and became the land. Lisuga's silver body scattered across the sky as the stars.
 5. Maguayan planted a seed on Licalibutan's broken body. From a bamboo tree came the first people, Sicalac and Sicabay.
@@ -17,13 +19,13 @@ Our one change, also decided: we do not use the ending of the source story that 
 Lines marked (source) come from the story page. Everything else is a new detail for the creator to confirm, change, or cut. Nothing here uses the other creation stories.
 
 ### Part 1, the age before
-There was only the sea beneath the sky, and nothing between them. Maguayan lay below and Captan rose above, and the two faced each other across empty air. (source: sea and sky only, Maguayan rules the sea, Captan rules the sky)
-DRAFT: they are not enemies. The sea reflects the sky and the sky waters the sea. The space between them is empty and silent, and that emptiness is the problem the story begins with.
+There was only the ocean beneath the sky, and nothing between them. Maguayan lay below and Captan rose above, and the two faced each other across empty air. (source: sea and sky only, Maguayan rules the sea, which in our story is the ocean, Captan rules the sky)
+DRAFT: they are not enemies. The ocean reflects the sky and the sky waters the ocean. The space between them is empty and silent, and that emptiness is the problem the story begins with.
 
 ### Part 2, the children and the four
-Maguayan and Captan's children, Lidagat (the sea) and Lihangin (the wind), married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga. (source)
+Maguayan's daughter Lidagat (the sea) and Captan's son Lihangin (the wind) married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga. (source)
 DRAFT personalities, so each one can carry meaning later:
-- Licalibutan: the strongest and proudest. (source) He is the one who wants a place of his own, not just the space between sea and sky.
+- Licalibutan: the strongest and proudest. (source) He is the one who wants a place of his own, not just the space between ocean and sky.
 - Liadlao: warm and bright, loyal to his brother, who follows the others with a warm heart and no plan.
 - Libulan: quiet and watchful, who sees where this is going and goes anyway out of loyalty.
 - Lisuga: the silver one, the youngest, who does not want war and is swept up in it.
@@ -34,7 +36,7 @@ DRAFT motive: Licalibutan believes that something that lives between two powers 
 
 ### Part 4, the lightning
 Captan struck the brothers with lightning. (source) Libulan became the moon, Liadlao became the sun, Licalibutan's rocky body broke apart to form land, and Lisuga's silver body scattered as the stars. (source)
-DRAFT: Captan did not want to destroy his grandchildren. He struck to stop the fall of his sky, and the lightning could not be taken back. What was left was beautiful and broken at once: light, a moon, a field of stars, and wreckage that became land. Captan's judgment is real, and so is his grief.
+DRAFT: Captan did not want to destroy her grandchildren. She struck to stop the fall of her sky, and the lightning could not be taken back. What was left was beautiful and broken at once: light, a moon, a field of stars, and wreckage that became land. Captan's judgment is real, and so is her grief.
 
 ### Part 5, the seed
 Maguayan planted a seed on Licalibutan's broken body. From a bamboo tree came the first people, Sicalac and Sicabay. (source)
@@ -46,7 +48,7 @@ DRAFT: Pandaguan's story repeats Licalibutan's pride on a smaller scale. The wor
 
 ### Part 7, the scattering
 The gods scattered the peoples across the earth. (source)
-DRAFT: the end of the first age. The gods step back from the world and leave it to the people. What remains of them are the sun, the moon, the stars, the land, the sea, the sky, and the hope in the seed.
+DRAFT: the end of the first age. The gods step back from the world and leave it to the people. What remains of them are the sun, the moon, the stars, the land, the ocean, the sea, the sky, and the hope in the seed.
 
 ## What this means for the mythos (DRAFT)
 - Two forces run through every story: the hope of Maguayan's seed (hiraya) and the pride of Licalibutan (the attack on the sky). Every Agimat is born from a wish, and a wish echoes one or the other. A wish of hope makes a helper. A wish of pride makes something dangerous. This is why the elder warns that not all the ten are friends.
@@ -68,21 +70,21 @@ The children of the first gods also became mythical creatures and beings, and so
 
 ## The main gods (DRAFT profiles, only the roles are from the source)
 
-### Maguayan, god of the sea
-- From the source: rules the sea, planted the seed that grew the first people.
+### Maguayan, god of the ocean
+- From the source (where he rules the sea): planted the seed that grew the first people.
 - DRAFT: the patient one. He answers a broken world with hope, not revenge. His gift to people is the First Wish. He is the source of hiraya, the Agimats, and the idea that dreams can come true.
 - OPEN: his look, his voice, how he shows himself, whether he is still awake.
 
-### Captan, god of the sky
+### Captan, goddess of the sky (female by the creator's decision, 2026-12-27; male in the source)
 - From the source: rules the sky, struck the rebels with lightning, struck Pandaguan, scattered the peoples.
-- DRAFT: the guardian and the judge. He is not cruel, but he protects the order of the sky at any cost. He is the reason pride is dangerous in this world and why some Agimats born from pride are feared.
-- OPEN: his look, his voice, whether he sees the Agimats as a threat or a promise.
+- DRAFT: the guardian and the judge. She is not cruel, but she protects the order of the sky at any cost. She is the reason pride is dangerous in this world and why some Agimats born from pride are feared.
+- OPEN: her look, her voice, whether she sees the Agimats as a threat or a promise.
 
 ### Their descendants (names from the source, roles are OPEN)
 | Name | From the source | Idea for Hiraya (DRAFT) |
 |------|-----------------|--------------------------|
-| Lidagat | The sea, child of the gods | The sea spirit, the tides, the river mouths |
-| Lihangin | The wind, child of the gods | The wind spirit, who carries words (fits reading aloud) |
+| Lidagat | The sea, daughter of Maguayan | The sea spirit, the tides, the river mouths |
+| Lihangin | The wind, son of Captan | The wind spirit, who carries words (fits reading aloud) |
 | Licalibutan | The proud one, became the land | The land, and the memory of pride. Could be the root of the dangerous Agimats |
 | Liadlao | Became the sun | The sun, the dawn. Fits Banaag and the dawn splash on page 31 |
 | Libulan | Became the moon | The moon, the night. Fits the quiet night in Butuan on pages 43 to 45 |
@@ -93,4 +95,4 @@ The children of the first gods also became mythical creatures and beings, and so
 ## How the gods fit with the rest of the mythos
 - Agimats are patroned by the gods and their family, and carry wishes that echo Maguayan's seed (hope) or Licalibutan's attack (pride). Captan's lightning is judgment on pride.
 - The diwata and anito from folklore (see 03-folklore-sources.md) can be the spirits that carry out the gods' will and answer wishes. How they relate to the main gods is OPEN.
-- Butuan, the Rajah, and the elder (1003) may or may not know these gods by these names. In real history, Butuan blended Hindu, Buddhist, and spirit beliefs (see 03-world-and-history.md). OPEN: whether the people of Butuan call the sky and sea gods Captan and Maguayan, or other names.
+- Butuan, the Rajah, and the elder (1003) may or may not know these gods by these names. In real history, Butuan blended Hindu, Buddhist, and spirit beliefs (see 03-world-and-history.md). OPEN: whether the people of Butuan call the sky and ocean gods Captan and Maguayan, or other names.

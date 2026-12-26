@@ -7,7 +7,7 @@
 4. Baybayin, the old Filipino script, is the portal key. Reading the inscription on the bamboo tube aloud sends the four to Butuan.
 5. The words read at the end of the chapter 1 reading are "Hiraya manawari", the wish that your dreams come true.
 6. The four arrive in Butuan in the year 1003 (arc 1 covers 1001 to 1009). History is used as flavor, the story comes first.
-7. The main creation story of this universe is "How the World Was Made", with Maguayan (sea) and Captan (sky) as the main gods (decided 2026-11-10). See 06-the-gods-and-creation.md.
+7. The main creation story of this universe is "How the World Was Made", with Maguayan (ocean, male) and Captan (sky, female) as the main gods (decided 2026-11-10; ocean and genders decided 2026-12-27). Lidagat, the sea, is Maguayan's daughter. Lihangin, the wind, is Captan's son. See 06-the-gods-and-creation.md.
 8. The gods of the main story are the patrons of the Agimats. The two strongest Agimats come from Maguayan and Captan, their children have the next strongest, and so on (decided 2026-11-10). See 02-the-ten-agimats.md.
 9. The children of the first gods became mythical creatures and beings, and some became demigods with powers (decided 2026-11-10). See 07-beings-and-demigods.md.
 10. Jeff's necklace is the Agimat of Liadlao, the sun (decided 2026-11-10). See 02-the-ten-agimats.md.
