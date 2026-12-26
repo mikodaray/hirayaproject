@@ -20,7 +20,13 @@ Lines marked (source) come from the story page. Everything else is a new detail 
 
 ### Part 1, the age before
 There was only the ocean beneath the sky, and nothing between them. Maguayan lay below and Captan rose above, and the two faced each other across empty air. (source: sea and sky only, Maguayan rules the sea, which in our story is the ocean, Captan rules the sky)
-DRAFT: they are not enemies. The ocean reflects the sky and the sky waters the ocean. The space between them is empty and silent, and that emptiness is the problem the story begins with.
+
+### The war before the peace (DECIDED by the creator, 2026-12-27)
+For hundreds of thousands of years the ocean and the sky were at war. Maguayan and Captan each made soldiers out of their own element, and each created a child in their own likeness to lead them as generals.
+
+In the end they grew tired. Many of their soldiers had died, and all their children were dead except one each: Lidagat for Maguayan, and Lihangin for Captan. The fighting had done nothing but damage.
+
+So they made peace. Each offered their only remaining child in marriage, and Lidagat and Lihangin were wed.
 
 ### Part 2, the children and the four
 Maguayan's daughter Lidagat (the sea) and Captan's son Lihangin (the wind) married and had four children: Licalibutan, Liadlao, Libulan, and Lisuga. (source)
