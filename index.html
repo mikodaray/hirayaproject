@@ -177,7 +177,7 @@
 
   <section id="grid" aria-label="All pages">
     <h2>All pages</h2>
-    <p>Cover first, then pages 1 to 50, in order from left to right. Pages that are not drawn yet show the storyboard script in the planned panel layout.</p>
+    <p>Cover first, then pages 1 to 54, in order from left to right. Pages that are not drawn yet show the storyboard script in the planned panel layout.</p>
     <div class="cards" id="cards"></div>
   </section>
 </main>
@@ -203,8 +203,15 @@
   (function fill() {
     // 2026-11-23: the creator asked to take the page art out while the storyboard is being reworked.
     // No page image is final yet, so every page shows its storyboard script instead. The files are still in art/pages/.
+    // 2026-12-27: the creator asked for a full color chapter. Pages in COLOR_PAGES show their art, the rest show the script.
+    // The list is written by tools/publish-color-pages.py.
+    var COLOR_PAGES = [1, 2, 3, 5, 6];
+    var COLOR_V = 1;
     var LAST = 54;
-    for (var n = 1; n <= LAST; n++) PAGES.push({ label: "Page " + n, title: "Page " + n, src: null });
+    for (var n = 1; n <= LAST; n++) {
+      var nn = (n < 10 ? "0" : "") + n, drawn = COLOR_PAGES.indexOf(n) >= 0;
+      PAGES.push({ label: "Page " + n, title: "Page " + n, src: drawn ? "art/pages/color/web/ch1-page-" + nn + ".jpg?v=" + COLOR_V : null, full: drawn ? "art/pages/color/ch1-page-" + nn + ".png" : null });
+    }
     for (var i = 1; i < PAGES.length; i++) {
       var n2 = i;
       var start = Math.floor((n2 - 1) / 10) * 10 + 1;

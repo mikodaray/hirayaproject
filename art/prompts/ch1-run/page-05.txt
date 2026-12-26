@@ -1,0 +1,39 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, HAL BAUTISTA, MEL, NIKKI. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: six panels: a small panel on the left and a wide panel on the right in the top row, three small panels side by side in the middle row, and one medium panel across the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, HAL BAUTISTA, MEL, NIKKI.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+HAL BAUTISTA: 18 year old male student. Neat combed chestnut brown hair, big round thin black framed glasses, big expressive eyes, freckles. The SHORTEST, his head reaches Jeff's chest, but with a normal 18 year old body, never a child or chibi. His backpack is huge, bigger than his torso, always the same size.
+MEL: 18 year old male student. Long wavy golden blonde hair, very big, tall and heavy, gentle face, the TALLEST of the four. Carries a wooden violin and bow. Never wears glasses.
+NIKKI: 18 year old female student. Long wavy chestnut brown hair with a side part and a white hair clip, a fuller figure drawn naturally and modestly, white blouse and white skirt. Never wears glasses.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the front walkway of the school, morning.
+
+PANEL 1, small, top left. Hal alone, bristling, one finger raised in protest, the other hand a fist at his side. He wears his glasses. Lettering: Hal says "I am NOT a pocket edition!"
+
+PANEL 2, wide, top right. NIKKI ON THE LEFT has just taken Hal's round glasses and holds them high above her head by one temple arm in her right hand. HAL ON THE RIGHT, without glasses, blinks and squints, both hands at his own cheeks. Two of her friends laugh far behind. Sound effect: "HABLOT".
+
+PANEL 3, small, middle row left. What Hal sees without glasses: only soft blurred color shapes and smears, no clear faces. Lettering: one cloud shaped thought bubble with small trailing circles reads "I can't see anything".
+
+PANEL 4, small, middle row center. NIKKI ON THE LEFT, waist up, holds the glasses up high with one straight arm. HAL ON THE RIGHT, without glasses, jumps with one arm stretched up, his closed hand well below the glasses. Lettering: Nikki says "Aww. He can't even jump." Sound effect: "HOP".
+
+PANEL 5, small, middle row right. Mel alone, chest up, lowering his violin, worried. Lettering: Mel says "Nikki, please. Those are his."
+
+PANEL 6, medium, across the bottom. Close up of Jeff alone, from the chest up, facing left, calm and sharp. The stone pendant swings once on its cord. Behind him the background is dark and empty. No speech. Sound effect: "TIBOK".
+
+PAGE NOTES: GLASSES: Hal wears his glasses only in panel 1. In panels 2 and 4 his face has NO glasses, because Nikki holds them, and there is only that one pair on the page. Nobody else wears glasses. No caption boxes on this page.
+
+FACES, animated and clear: Hal is indignant, then panicked and squinting. Nikki laughs and mocks playfully. Mel is troubled, eyebrows tilted. Jeff is calm and steady, jaw set.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

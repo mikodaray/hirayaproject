@@ -1,0 +1,40 @@
+REFERENCE IMAGE: the attached image has labeled panels: DURIAN CITY HIGH SCHOOL, JEFF, HAL BAUTISTA, MEL. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: six panels: a wide strip across the top, then in the middle a tall panel on the left and three small panels stacked on the right, then a large panel across the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, HAL BAUTISTA, MEL.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+HAL BAUTISTA: 18 year old male student. Neat combed chestnut brown hair, big round thin black framed glasses, big expressive eyes, freckles. The SHORTEST, his head reaches Jeff's chest, but with a normal 18 year old body, never a child or chibi. His backpack is huge, bigger than his torso, always the same size.
+MEL: 18 year old male student. Long wavy golden blonde hair, very big, tall and heavy, gentle face, the TALLEST of the four. Carries a wooden violin and bow. Never wears glasses.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the wide front steps of Durian City High School, morning. The steps have a metal railing.
+
+PANEL 1, wide strip across the top. The front steps of the school. Glowing music notes on flowing lines drift through the air from right to left. Five students on the steps have stopped to listen. The musician is not visible yet. Sound effect: "LALALA" flowing along the notes.
+
+PANEL 2, tall, middle left. Mel sits on the school steps, full figure, eyes closed, playing. The violin is tucked under his chin on his left shoulder. His left hand holds the violin neck, his right hand holds the bow across the strings. Both arms are clear and separate. No lettering.
+
+PANEL 3, small, top of the right stack. Jeff on the left and Hal on the right arrive at the bottom of the steps, seen from the front. Hal waves one open hand high and holds a folded brown paper bag against his chest with the other. Jeff has one hand on his bag strap. Sound effect: "TAP TAP".
+
+PANEL 4, small, middle of the right stack. Close up of Mel alone, eyes just opened, a gentle smile, chin still on the violin. No hands. No lettering.
+
+PANEL 5, small, bottom of the right stack. Mel from the side, lowering the bow from the strings with his right hand. Lettering: a speech bubble from Mel reads "Good morning. I made something new."
+
+PANEL 6, large, across the bottom. The trio together on the steps, morning light. JEFF ON THE LEFT leans back on the railing, his thick book under one arm. HAL IN THE MIDDLE stands two steps higher so his head reaches Mel's shoulder, paper bag in one hand. MEL ON THE RIGHT stands, violin and bow held down at his side in one hand. Lettering, in this reading order: high on the left, Jeff says "It sounds like sunrise." In the middle, a little lower, Hal says "It sounds like pandesal." On the far right, on the RIGHT side of Mel's head and away from Hal, Mel says "Both are correct." with the tail pointing left at Mel's mouth. A caption box in the bottom right corner reads "Mel Charlie Abaldado. The violin is the one thing that always makes sense to him."
+
+PAGE NOTES: Jeff and Hal were introduced earlier, so only Mel gets a caption box. The school sign is not readable. Nobody except Hal wears glasses.
+
+FACES, animated and clear: Mel is serene and lost in the music, then warm and gently smiling. Hal is excited and bouncing. Jeff is relaxed with a small genuine smile. The listening students are dreamy.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+BACKGROUND PEOPLE: five in panel 1, two far away in panel 6. Every one is a different person with a different height, build, haircut, bag and pose. No clones, no look alikes, nobody resembles a named character. Boys wear the blue shirt and khaki pants, never a white shirt. Girls wear a white blouse and white skirt.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

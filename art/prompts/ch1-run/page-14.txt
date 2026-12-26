@@ -1,0 +1,40 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, SIR ARCHIE. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: six panels: three small panels side by side across the top, then a wide panel, then a small panel on the left and a large panel on the right at the bottom.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, SIR ARCHIE, LIBULAN, LIADLAO, LISUGA.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+SIR ARCHIE: young male teacher. Messy short pure white hair, thin dark rectangle glasses, tall, muscular, cream buttoned shirt under a long cardigan, ID lanyard. ALWAYS wears his rectangle glasses.
+LIBULAN: a slim young god with pale silver blue skin and straight white hair to his shoulders, a dark blue wrap.
+LIADLAO: a young god with glowing warm GOLD skin and short flame like golden hair, a red woven wrap.
+LISUGA: the youngest and smallest, a girl goddess with silver skin, long silver hair full of tiny points of light, a simple white woven dress.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the ancient sky and sea after the lightning, then the homeroom classroom in late morning.
+
+PANEL 1, small, top left, myth panel. Libulan curled up and turning into a round pale moon in the dark. Lettering: a caption box reads "Libulan became the moon."
+
+PANEL 2, small, top center, myth panel. Liadlao, arms spread, turning into a burning golden sun. Lettering: a caption box reads "Liadlao became the sun."
+
+PANEL 3, small, top right, myth panel. Lisuga, eyes closed, gently breaking apart into countless small stars. Lettering: a caption box reads "Lisuga, who never wanted the war, became the stars."
+
+PANEL 4, wide, myth panel. Seen from high above: a giant figure of broken brown rock lies in the sea, and his pieces are green islands with beaches. Waves and spray. Lettering: a caption box reads "And Licalibutan became the ground we are standing on." Sound effect: "LAGABOG".
+
+PANEL 5, small, bottom left, myth panel. One huge hand made of sea water with five fingers sets a single glowing seed into cracked rock, and a green bamboo shoot rises beside it. Lettering: a caption box reads "Then the sea planted a wish in the wreckage."
+
+PANEL 6, large, bottom right, present day. JEFF ON THE LEFT sits at his desk by the window, both hands resting flat on the desk in a bar of golden sunlight, staring at the light. SIR ARCHIE ON THE RIGHT stands further back and watches him. Lettering: on the right Sir Archie says "The Sangkapuluan. Our islands. A broken brother, and a wish planted in him." A caption box in the bottom left corner reads "Hiraya." Sound effect: "KINANG" by the light.
+
+PAGE NOTES: MYTH PANELS are drawn like an old Filipino ink manuscript in color: rough thick black brush lines, woodcut texture, a limited palette of indigo, gold, rust red and bone white on aged paper. Present day panels use the normal manga style. Jeff's pendant does not glow.
+
+FACES, animated and clear: The gods are peaceful and sad, not in pain. Jeff is quiet and moved. Sir Archie is thoughtful, as if he knows something.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

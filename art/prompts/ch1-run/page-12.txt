@@ -1,0 +1,36 @@
+There is no reference image for this page. Draw everything from the text.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: five panels: a wide panel across the top, then two small panels side by side, then a medium panel, then a large panel across the bottom.
+
+CHARACTER LOCK. Only these named characters appear: LICALIBUTAN, LIADLAO, LIBULAN, LISUGA.
+LICALIBUTAN: a broad, powerful young god with brown stone skin, cracks like rock, short dark hair, woven bark cloth wrap and stone armbands. The biggest of the four.
+LIADLAO: a young god with glowing warm GOLD skin and short flame like golden hair, a red woven wrap.
+LIBULAN: a slim young god with pale silver blue skin and straight white hair to his shoulders, a dark blue wrap.
+LISUGA: the youngest and smallest, a girl goddess with silver skin, long silver hair full of tiny points of light, a simple white woven dress.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the empty windy space between an endless sea below and an endless sky above. Far up in the clouds stands a huge golden gate.
+
+PANEL 1, wide, across the top. LICALIBUTAN ON THE LEFT stands with his back half turned, looking up at the tiny far golden gate in the upper right. Liadlao, Libulan and Lisuga sit on the wind behind him. Lettering: Licalibutan says "We live in the space between our grandfathers. Not sea. Not sky. Nothing of our own."
+
+PANEL 2, small, left. LIADLAO ON THE LEFT and LICALIBUTAN ON THE RIGHT face each other, chest up, no hands. Lettering: high on the left Liadlao says "It has always been enough." Lower on the right Licalibutan says "Enough is a word for people who are given things."
+
+PANEL 3, small, right. Close up of Libulan alone, face turned away, eyes down. No hands. No lettering.
+
+PANEL 4, medium. LISUGA ON THE LEFT, small, holds the forearm of LICALIBUTAN ON THE RIGHT with both hands and looks up at him. He looks away from her. Lettering: Lisuga says "Kuya. Please."
+
+PANEL 5, large, across the bottom. Low angle. LICALIBUTAN IN THE CENTER raises one closed fist toward the sky gate. LIADLAO stands behind him on the left and LIBULAN behind him on the right, arms at their sides. LISUGA, tiny, is left behind in the lower left corner, one arm reaching after them. Lettering: Licalibutan says "Then we take one." A caption box in the lower right corner reads "He was not wrong. That is what made them follow." Sound effect: "UGONG" across the sky.
+
+PAGE NOTES: MYTH PANELS are drawn like an old Filipino ink manuscript in color: rough thick black brush lines, woodcut texture, a limited palette of indigo, gold, rust red and bone white on aged paper. Present day panels use the normal manga style. The whole page is myth panels. No modern clothes or objects.
+
+FACES, animated and clear: Licalibutan is bitter, then fierce. Liadlao is warm and uneasy. Libulan has already decided and is sad. Lisuga is afraid and pleading.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

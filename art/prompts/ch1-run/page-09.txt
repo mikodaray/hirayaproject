@@ -1,0 +1,40 @@
+REFERENCE IMAGE: the attached image has labeled panels: JEFF, HAL BAUTISTA, MEL, NIKKI, SIR ARCHIE. Match each name to its panel. Use the panels for the look only, never for pose or expression, and match their colors. Never draw the labels, the panel borders or the sheet layout, and copy no text from the reference image onto this page.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: five panels: a wide panel across the top, then a small panel on the left and a medium panel on the right, then a small panel on the left and a large panel on the right in the bottom half.
+
+CHARACTER LOCK. Only these named characters appear: JEFF, HAL BAUTISTA, MEL, NIKKI, SIR ARCHIE.
+JEFF: 18 year old male student. Messy ube purple hair falling over one eye, narrow calm eyes, tall and lean, a small stone pendant on a cord around his neck, one shoulder bag strap. He NEVER wears glasses.
+HAL BAUTISTA: 18 year old male student. Neat combed chestnut brown hair, big round thin black framed glasses, big expressive eyes, freckles. The SHORTEST, his head reaches Jeff's chest, but with a normal 18 year old body, never a child or chibi. His backpack is huge, bigger than his torso, always the same size.
+MEL: 18 year old male student. Long wavy golden blonde hair, very big, tall and heavy, gentle face, the TALLEST of the four. Carries a wooden violin and bow. Never wears glasses.
+NIKKI: 18 year old female student. Long wavy chestnut brown hair with a side part and a white hair clip, a fuller figure drawn naturally and modestly, white blouse and white skirt. Never wears glasses.
+SIR ARCHIE: young male teacher. Messy short pure white hair, thin dark rectangle glasses, tall, muscular, cream buttoned shirt under a long cardigan, ID lanyard. ALWAYS wears his rectangle glasses.
+Male students wear the boys uniform, a blue short sleeved buttoned shirt, khaki pants and black shoes.
+Same face, hair, build and clothes in every panel.
+
+SETTING: a homeroom classroom, morning: wooden desks, ceiling fans, a green chalkboard, open windows with a courtyard view.
+
+PANEL 1, wide, across the top. The classroom from the back, eight students seated at desks seen from behind, facing the chalkboard, chalk dust in the sunlight. No named characters. Sound effect: "DALDAL DALDAL" over the students and "UGONG" by the ceiling fan.
+
+PANEL 2, small, second row left. Sir Archie alone at the front, waist up, leaning on his desk with one hand, the other hand holding a steel coffee thermos. Lettering: a caption box at the bottom reads "Mr. Archibald Oronies. Everyone calls him Sir Archie."
+
+PANEL 3, medium, second row right, split by thin lines into four equal vertical strips, one face in each strip, chest up, no hands. Left to right: Jeff, Hal, Mel, Nikki. At the top of each strip a bubble with a tail pointing up out of the panel, and under it the answer from the face. Strip 1: "Victorio?" then Jeff "Present, sir." Strip 2: "Bautista?" then Hal "Here, Sir! Alive!" Strip 3: "Abaldado?" then Mel "Present." Strip 4: "Legazpi?" then Nikki "...Present."
+
+PANEL 4, small, bottom left. Nikki alone at her desk in the front, twisted around in her seat, glaring at someone behind her, one arm on the chair back. Sound effect: "TITIG".
+
+PANEL 5, large, bottom right. Sir Archie from behind at three quarter view, writing on the chalkboard with chalk in his raised right hand. The board shows one word in big chalk capital letters: SANGKAPULUAN. Sound effect: "KRIK KRIK" beside the chalk.
+
+PAGE NOTES: Only Sir Archie gets a caption box. The only text on the chalkboard is SANGKAPULUAN, spelled exactly S A N G K A P U L U A N.
+
+FACES, animated and clear: Sir Archie is calm and cool with a teacherly smile. Jeff is polite. Hal is cheerful and proud. Mel is gentle. Nikki is sulky, then glaring.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+BACKGROUND PEOPLE: eight in panel 1. Every one is a different person with a different height, build, haircut, bag and pose. No clones, no look alikes, nobody resembles a named character. Boys wear the blue shirt and khaki pants, never a white shirt. Girls wear a white blouse and white skirt.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.

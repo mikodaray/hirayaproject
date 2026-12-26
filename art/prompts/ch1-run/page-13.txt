@@ -1,0 +1,29 @@
+There is no reference image for this page. Draw everything from the text.
+
+A single vertical Japanese shonen manga page in FULL COLOR, aspect ratio 2:3, like the digitally colored edition of a printed manga. Hand drawn black ink linework with bold varied line weight and hatching, colored with rich flat cel colors and simple shadows. A normal printed manga page with separate bordered panels, NOT a scrolling webtoon. Clearly a drawing, not realistic, not 3D, not photographic. Bold shonen manga style with expressive faces and dynamic perspective. Panels read LEFT TO RIGHT, top to bottom, with even clean white gutters and an even white margin around the whole page.
+
+PAGE LAYOUT: ONE single full page image. No panels, only the even white margin around it.
+
+CHARACTER LOCK. Only these named characters appear: CAPTAN, LICALIBUTAN, LIADLAO, LIBULAN, LISUGA.
+CAPTAN, god of the sky: a vast figure made of storm cloud and pale light, broad shoulders, his face lost in shadow, robes of cloud.
+LICALIBUTAN: a broad, powerful young god with brown stone skin, cracks like rock, short dark hair, woven bark cloth wrap and stone armbands. The biggest of the four.
+LIADLAO: a young god with glowing warm GOLD skin and short flame like golden hair, a red woven wrap.
+LIBULAN: a slim young god with pale silver blue skin and straight white hair to his shoulders, a dark blue wrap.
+LISUGA: the youngest and smallest, a girl goddess with silver skin, long silver hair full of tiny points of light, a simple white woven dress.
+Same face, hair, build and clothes in every panel.
+
+SETTING: the golden gate of the sky among black storm clouds.
+
+PANEL 1, the full page. At the top CAPTAN rises enormous above the gate, his face lost in shadow, one huge open hand coming down with five fingers, white lightning forking out of the palm. In the middle, small against him, the three brothers at the gate, seen from behind: LICALIBUTAN in the center with one fist against the gate, LIADLAO on the left, LIBULAN on the right, each lit by the white light and thrown off balance. Far below at the bottom, LISUGA is a tiny silver figure, one arm reaching up. The light is pure white, everything else is deep black and indigo. Lettering: a caption box at the bottom left reads "Captan did not want to destroy them. He wanted the sky to hold." Sound effect: "KIDLAT", huge, along the lightning.
+
+PAGE NOTES: MYTH PANELS are drawn like an old Filipino ink manuscript in color: rough thick black brush lines, woodcut texture, a limited palette of indigo, gold, rust red and bone white on aged paper. Present day panels use the normal manga style. Heavy blacks. No blood and no wounds. No dialogue.
+
+FACES, animated and clear: The brothers are shocked and blinded by the light. Captan's face cannot be seen. Lisuga cries out.
+
+POSITION AND SPACING: follow the left and right positions exactly. Each named character appears at most ONCE inside a panel. Whoever speaks first is on the left or has the higher bubble, so the lines read in the order written. Every tail points at its own speaker. Clear room around each character, no merged bodies, no head, hand or face cut off by accident, and no bubble or caption over a face, a hand or an important object. A character keeps the same clothes, colors, bag and light on the whole page, but a different pose and camera angle in each panel.
+
+LETTERING: draw every speech bubble, caption box and sound effect exactly as written, spelled correctly, hand lettered, each one exactly once and as many words as written. Bubbles are plain rounded shapes, caption boxes are plain rectangles. Add NO other text, no name labels, no page number, no signage unless listed, no watermark, no Japanese sound effects.
+
+ANATOMY: every person has exactly two arms, two hands and two legs. Every arm has two segments and exactly ONE elbow. Every visible hand has four fingers and one thumb, count them, and wrists bend only in natural directions. Keep hands simple. Avoid black and white panels, extra or missing limbs or fingers, second copies of a character, swapped glasses, realistic or 3D rendering, and copies of any existing characters.
+
+Final anatomy pass before rendering: inspect every visible character and remove any extra limbs, extra fingers, duplicate hands, merged hands, phantom hands, or malformed joints.
